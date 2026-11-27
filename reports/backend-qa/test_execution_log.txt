@@ -1,0 +1,50 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.10.11, pytest-9.1.1, pluggy-1.7.0 -- C:\Users\LENOVO\Desktop\AI Learning Difficulty predictor\venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\LENOVO\Desktop\AI Learning Difficulty predictor
+plugins: anyio-4.15.1
+collecting ... collected 41 items
+
+backend/tests/test_qa_master_audit_suite.py::TestQAMasterAuditSuite::test_tc_auth_001_register_student_and_instructor PASSED [  2%]
+backend/tests/test_qa_master_audit_suite.py::TestQAMasterAuditSuite::test_tc_auth_002_003_duplicate_username_and_email_rejection PASSED [  4%]
+backend/tests/test_qa_master_audit_suite.py::TestQAMasterAuditSuite::test_tc_auth_004_admin_self_registration_forbidden PASSED [  7%]
+backend/tests/test_qa_master_audit_suite.py::TestQAMasterAuditSuite::test_tc_auth_005_006_login_validation PASSED [  9%]
+backend/tests/test_qa_master_audit_suite.py::TestQAMasterAuditSuite::test_tc_auth_007_008_auth_me_and_missing_token PASSED [ 12%]
+backend/tests/test_qa_master_audit_suite.py::TestQAMasterAuditSuite::test_tc_auth_009_010_forgot_password_and_logout PASSED [ 14%]
+backend/tests/test_qa_master_audit_suite.py::TestQAMasterAuditSuite::test_tc_rbac_001_to_003_student_forbidden_routes PASSED [ 17%]
+backend/tests/test_qa_master_audit_suite.py::TestQAMasterAuditSuite::test_tc_rbac_004_to_008_horizontal_isolation_and_pilot_review PASSED [ 19%]
+backend/tests/test_qa_master_audit_suite.py::TestQAMasterAuditSuite::test_tc_db_001_to_003_mongo_ping_indexes_and_update PASSED [ 21%]
+backend/tests/test_qa_master_audit_suite.py::TestQAMasterAuditSuite::test_tc_db_004_to_006_database_status_and_not_found PASSED [ 24%]
+backend/tests/test_qa_master_audit_suite.py::TestQAMasterAuditSuite::test_tc_user_001_to_004_profile_crud_and_avatar PASSED [ 26%]
+backend/tests/test_qa_master_audit_suite.py::TestQAMasterAuditSuite::test_tc_user_005_006_admin_list_and_status_toggle PASSED [ 29%]
+backend/tests/test_qa_master_audit_suite.py::TestQAMasterAuditSuite::test_tc_subj_001_to_008_subject_and_topic_lifecycle PASSED [ 31%]
+backend/tests/test_qa_master_audit_suite.py::TestQAMasterAuditSuite::test_tc_asmt_001_to_008_assessment_workflow_and_autograde PASSED [ 34%]
+backend/tests/test_qa_master_audit_suite.py::TestQAMasterAuditSuite::test_tc_ml_001_to_010_predictor_and_actual_performance_inference PASSED [ 36%]
+backend/tests/test_qa_master_audit_suite.py::TestQAMasterAuditSuite::test_tc_pdf_and_ai_001_to_006_extract_duplicate_and_mcqs PASSED [ 39%]
+backend/tests/test_qa_master_audit_suite.py::TestQAMasterAuditSuite::test_tc_rec_and_alerts_001_to_006 PASSED [ 41%]
+backend/tests/test_qa_master_audit_suite.py::TestQAMasterAuditSuite::test_tc_rpt_001_to_005_admin_overview_and_student_progress PASSED [ 43%]
+backend/tests/test_qa_master_audit_suite.py::TestQAMasterAuditSuite::test_tc_chat_001_to_006_contacts_messages_and_unread PASSED [ 46%]
+backend/tests/test_qa_master_audit_suite.py::TestQAMasterAuditSuite::test_tc_sec_001_to_007_headers_rate_limit_and_injection PASSED [ 48%]
+backend/tests/test_auth.py::test_register_success PASSED                 [ 51%]
+backend/tests/test_auth.py::test_register_duplicate_username PASSED      [ 53%]
+backend/tests/test_auth.py::test_login_success PASSED                    [ 56%]
+backend/tests/test_auth.py::test_login_invalid_password PASSED           [ 58%]
+backend/tests/test_auth.py::test_get_current_user_me PASSED              [ 60%]
+backend/tests/test_auth.py::test_unauthorized_without_token PASSED       [ 63%]
+backend/tests/test_auth.py::test_security_headers_present PASSED         [ 65%]
+backend/tests/test_auth.py::test_readiness_probe PASSED                  [ 68%]
+backend/tests/test_auth.py::test_health_and_readiness_trailing_slashes_and_aliases PASSED [ 70%]
+backend/tests/test_auth.py::test_readiness_probe_degraded_when_dependencies_fail PASSED [ 73%]
+backend/tests/test_auth.py::test_rate_limiter_protection PASSED          [ 75%]
+backend/tests/test_auth.py::test_admin_self_registration_forbidden PASSED [ 78%]
+backend/tests/test_auth.py::test_forgot_password_endpoint PASSED         [ 80%]
+backend/tests/test_pre_pilot_remediation.py::test_shadow_mode_disabled_by_default PASSED [ 82%]
+backend/tests/test_pre_pilot_remediation.py::test_shadow_mode_admin_toggle PASSED [ 85%]
+backend/tests/test_pre_pilot_remediation.py::test_production_response_invariance_and_shadow_execution PASSED [ 87%]
+backend/tests/test_pre_pilot_remediation.py::test_shadow_failure_safety_never_breaks_production PASSED [ 90%]
+backend/tests/test_pre_pilot_remediation.py::test_candidate_prediction_generates_no_alerts_or_recommendations PASSED [ 92%]
+backend/tests/test_pre_pilot_remediation.py::test_instructor_pilot_review_authorization_and_workflow PASSED [ 95%]
+backend/tests/test_pre_pilot_remediation.py::test_outlier_telemetry_detection_and_clamping PASSED [ 97%]
+backend/tests/test_pre_pilot_remediation.py::test_leakage_safe_training_pipeline_and_model_version_isolation PASSED [100%]
+
+======================== 41 passed in 61.53s (0:01:01) ========================

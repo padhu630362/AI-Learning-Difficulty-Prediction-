@@ -322,12 +322,17 @@ class ShadowService:
 
         if current_user.role == 'instructor':
             taught_ids = [s.id for s in Subject.query.filter_by(instructor_id=current_user.id).all()]
-            query = query.filter(ShadowAuditRecord.subject_id.in_(taught_ids))
+            if subject_id:
+                if subject_id not in taught_ids:
+                    return {'records': [], 'total': 0, 'pages': 0, 'current_page': 1}
+                query = query.filter_by(subject_id=subject_id)
+            else:
+                query = query.filter(ShadowAuditRecord.subject_id.in_(taught_ids))
         elif current_user.role != 'admin':
             return {'records': [], 'total': 0, 'pages': 0, 'current_page': 1}
-
-        if subject_id:
-            query = query.filter_by(subject_id=subject_id)
+        else:
+            if subject_id:
+                query = query.filter_by(subject_id=subject_id)
         if topic_id:
             query = query.filter_by(topic_id=topic_id)
         if review_decision:

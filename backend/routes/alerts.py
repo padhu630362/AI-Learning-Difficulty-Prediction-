@@ -19,12 +19,15 @@ def get_alerts():
 
     query = InstructorAlert.query
 
-    # If instructor, filter to subjects they teach (unless admin)
+    # If instructor, filter to subjects they teach or assigned students (unless admin)
     if request.current_user.role == 'instructor':
+        from backend.models.academic import get_instructor_assigned_student_ids
+        assigned_student_ids = get_instructor_assigned_student_ids(request.current_user.id)
         taught_subject_ids = [s.id for s in Subject.query.filter_by(instructor_id=request.current_user.id).all()]
         query = query.filter(
             (InstructorAlert.instructor_id == request.current_user.id) |
-            (InstructorAlert.subject_id.in_(taught_subject_ids))
+            (InstructorAlert.subject_id.in_(taught_subject_ids)) |
+            (InstructorAlert.student_id.in_(assigned_student_ids))
         )
 
     if is_reviewed_param is not None:
@@ -114,9 +117,11 @@ def scan_alerts():
     if not subject:
         return jsonify({'error': 'Subject not found'}), 404
 
-    # Security check: Instructor can only scan their own subjects
-    if request.current_user.role == 'instructor' and subject.instructor_id != request.current_user.id:
-        return jsonify({'error': 'Unauthorized: You can only scan subjects you teach.'}), 403
+    # Security check: Instructor can only scan their own subjects or assigned student subjects
+    if request.current_user.role == 'instructor':
+        from backend.models.academic import is_instructor_authorized_for_subject
+        if not is_instructor_authorized_for_subject(request.current_user.id, subject):
+            return jsonify({'error': 'Unauthorized: You can only scan subjects you teach or for assigned students.'}), 403
 
     students = User.query.filter_by(role='student', is_active=True).all()
     total_generated = 0

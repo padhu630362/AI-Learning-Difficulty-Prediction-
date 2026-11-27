@@ -1,0 +1,13 @@
+{
+  "version_tag": "oulad_candidate_v1",
+  "dataset_source": "Open University Learning Analytics Dataset (OULAD)",
+  "created_at": "2026-10-29T12:16:26.977927+00:00",
+  "best_candidate_architecture": "RandomForest",
+  "baseline_architecture": "LogisticRegression",
+  "temporal_cutoff_day": 60,
+  "target_definition": "3-Class Derived Academic Risk (Low, Moderate, High)",
+  "leakage_safe": true,
+  "group_aware_split_column": "id_student",
+  "production_active": false,
+  "notice": "Candidate model ONLY. Active production baseline v1.0.0-production-baseline is untouched."
+}

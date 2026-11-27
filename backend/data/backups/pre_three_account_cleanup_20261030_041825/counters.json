@@ -1,0 +1,94 @@
+[
+  {
+    "_id": "users",
+    "seq": 88
+  },
+  {
+    "_id": "subjects",
+    "seq": 48
+  },
+  {
+    "_id": "topics",
+    "seq": 42
+  },
+  {
+    "_id": "assessments",
+    "seq": 18
+  },
+  {
+    "_id": "student_assessment_results",
+    "seq": 27
+  },
+  {
+    "_id": "topic_materials",
+    "seq": 20
+  },
+  {
+    "_id": "prediction_records",
+    "seq": 37
+  },
+  {
+    "_id": "model_versions",
+    "seq": 4
+  },
+  {
+    "_id": "dataset_records",
+    "seq": 2
+  },
+  {
+    "_id": "study_recommendations",
+    "seq": 22
+  },
+  {
+    "_id": "instructor_alerts",
+    "seq": 7
+  },
+  {
+    "_id": "conversations",
+    "seq": 20
+  },
+  {
+    "_id": "chat_messages",
+    "seq": 23
+  },
+  {
+    "_id": "notifications",
+    "seq": 39
+  },
+  {
+    "_id": "password_reset_otps",
+    "seq": 23
+  },
+  {
+    "_id": "audit_events",
+    "seq": 0
+  },
+  {
+    "_id": "outlier_telemetry_records",
+    "seq": 0
+  },
+  {
+    "_id": "shadow_audit_records",
+    "seq": 0
+  },
+  {
+    "_id": "conversation_participants",
+    "seq": 15
+  },
+  {
+    "_id": "student_instructor_assignments",
+    "seq": 2
+  },
+  {
+    "_id": "practice_quiz_sessions",
+    "seq": 7
+  },
+  {
+    "_id": "practice_quiz_attempts",
+    "seq": 6
+  },
+  {
+    "_id": "alert_follow_ups",
+    "seq": 1
+  }
+]

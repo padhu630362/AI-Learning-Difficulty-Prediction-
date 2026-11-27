@@ -1,0 +1,283 @@
+[
+  {
+    "_id": {
+      "$oid": "6ae2dc8ef789640faf4374b6"
+    },
+    "id": 1,
+    "code": "CS101",
+    "name": "Data Structures & Algorithms",
+    "description": "Fundamental computing concepts including linked structures, trees, algorithm design, and algorithmic complexity.",
+    "instructor_id": 2,
+    "created_at": "2026-10-26 09:07:01.541968",
+    "updated_at": "2026-10-26 09:07:01.541968"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ef789640faf4374b7"
+    },
+    "id": 2,
+    "code": "MATH201",
+    "name": "Linear Algebra & Vector Spaces",
+    "description": "Matrices, Gaussian elimination, eigenvalues, eigenvectors, and linear transformations.",
+    "instructor_id": 3,
+    "created_at": "2026-10-26 09:07:01.541968",
+    "updated_at": "2026-10-26 09:07:01.541968"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2e318b9122d3681843ddc"
+    },
+    "id": 3,
+    "academic_term": "Fall 2026",
+    "code": "CS169",
+    "created_at": "2026-10-29T06:09:29.262831",
+    "description": "Large scale distributed consensus, fault tolerance, and cloud computing architectures.",
+    "instructor_id": 1,
+    "name": "Cloud & Distributed Systems 1793254169",
+    "updated_at": "2026-10-29T06:09:29.262831"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2e31ab9122d3681843de1"
+    },
+    "id": 4,
+    "academic_term": null,
+    "code": "AIF1101",
+    "created_at": "2026-10-29T06:09:30.523540",
+    "description": "Introduction to search algorithms and knowledge representation.",
+    "instructor_id": 2,
+    "name": "Artificial Intelligence Foundations 1793254170",
+    "updated_at": "2026-10-29T06:09:30.523540"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2e31cb9122d3681843de6"
+    },
+    "id": 5,
+    "academic_term": null,
+    "code": "TP172",
+    "created_at": "2026-10-29T06:09:32.699225",
+    "description": "",
+    "instructor_id": 1,
+    "name": "Topic Test Course 1793254172",
+    "updated_at": "2026-10-29T06:09:32.699225"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2e34eb9122d3681843e72"
+    },
+    "id": 6,
+    "academic_term": "Fall 2026",
+    "code": "CS223",
+    "created_at": "2026-10-29T06:10:23.117085",
+    "description": "Large scale distributed consensus, fault tolerance, and cloud computing architectures.",
+    "instructor_id": 1,
+    "name": "Cloud & Distributed Systems 1793254223",
+    "updated_at": "2026-10-29T06:10:23.117085"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2e350b9122d3681843e79"
+    },
+    "id": 7,
+    "academic_term": null,
+    "code": "AIF1102",
+    "created_at": "2026-10-29T06:10:25.006832",
+    "description": "Introduction to search algorithms and knowledge representation.",
+    "instructor_id": 2,
+    "name": "Artificial Intelligence Foundations 1793254224",
+    "updated_at": "2026-10-29T06:10:25.006832"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2e355b9122d3681843e82"
+    },
+    "id": 8,
+    "academic_term": null,
+    "code": "TP229",
+    "created_at": "2026-10-29T06:10:29.538276",
+    "description": "",
+    "instructor_id": 1,
+    "name": "Topic Test Course 1793254229",
+    "updated_at": "2026-10-29T06:10:29.538276"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2e373b9122d3681843ed7"
+    },
+    "id": 9,
+    "academic_term": "Fall 2026",
+    "code": "CS259",
+    "created_at": "2026-10-29T06:10:59.621957",
+    "description": "Large scale distributed consensus, fault tolerance, and cloud computing architectures.",
+    "instructor_id": 1,
+    "name": "Cloud & Distributed Systems 1793254259",
+    "updated_at": "2026-10-29T06:10:59.621957"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2e374b9122d3681843edd"
+    },
+    "id": 10,
+    "academic_term": null,
+    "code": "AIF1103",
+    "created_at": "2026-10-29T06:11:00.881920",
+    "description": "Introduction to search algorithms and knowledge representation.",
+    "instructor_id": 2,
+    "name": "Artificial Intelligence Foundations 1793254260",
+    "updated_at": "2026-10-29T06:11:00.881920"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2e37bb9122d3681843eeb"
+    },
+    "id": 11,
+    "academic_term": null,
+    "code": "TP267",
+    "created_at": "2026-10-29T06:11:07.277392",
+    "description": "",
+    "instructor_id": 1,
+    "name": "Topic Test Course 1793254267",
+    "updated_at": "2026-10-29T06:11:07.277392"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2ea57b9122d3681845499"
+    },
+    "id": 12,
+    "academic_term": "Fall 2026",
+    "code": "CS23",
+    "created_at": "2026-10-29T06:40:23.664168",
+    "description": "Large scale distributed consensus, fault tolerance, and cloud computing architectures.",
+    "instructor_id": 1,
+    "name": "Cloud & Distributed Systems 1793256023",
+    "student_id": null,
+    "updated_at": "2026-10-29T06:40:23.664168"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2ea57b9122d368184549a"
+    },
+    "id": 13,
+    "academic_term": null,
+    "code": "AIF1104",
+    "created_at": "2026-10-29T06:40:24.175422",
+    "description": "Introduction to search algorithms and knowledge representation.",
+    "instructor_id": 2,
+    "name": "Artificial Intelligence Foundations 1793256024",
+    "student_id": null,
+    "updated_at": "2026-10-29T06:40:24.175422"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2ea58b9122d368184549b"
+    },
+    "id": 14,
+    "academic_term": null,
+    "code": "HACK101",
+    "created_at": "2026-10-29T06:40:24.604797",
+    "description": "",
+    "instructor_id": null,
+    "name": "Hacker Subject Unauthorized",
+    "student_id": 4,
+    "updated_at": "2026-10-29T06:40:24.604797"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2ea59b9122d368184549f"
+    },
+    "id": 15,
+    "academic_term": null,
+    "code": "TP26",
+    "created_at": "2026-10-29T06:40:26.406067",
+    "description": "",
+    "instructor_id": 1,
+    "name": "Topic Test Course 1793256026",
+    "student_id": null,
+    "updated_at": "2026-10-29T06:40:26.406067"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2f311b9122d3681847413"
+    },
+    "id": 16,
+    "academic_term": "Fall 2026",
+    "code": "CS258",
+    "created_at": "2026-10-29T07:17:38.138943",
+    "description": "Large scale distributed consensus, fault tolerance, and cloud computing architectures.",
+    "instructor_id": 1,
+    "name": "Cloud & Distributed Systems 1793258258",
+    "student_id": null,
+    "updated_at": "2026-10-29T07:17:38.138943"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2f311b9122d3681847416"
+    },
+    "id": 17,
+    "academic_term": null,
+    "code": "AIF1105",
+    "created_at": "2026-10-29T07:17:38.953269",
+    "description": "Introduction to search algorithms and knowledge representation.",
+    "instructor_id": 2,
+    "name": "Artificial Intelligence Foundations 1793258258",
+    "student_id": null,
+    "updated_at": "2026-10-29T07:17:38.953269"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2f312b9122d3681847419"
+    },
+    "id": 18,
+    "academic_term": null,
+    "code": "STU259",
+    "created_at": "2026-10-29T07:17:39.867521",
+    "description": "",
+    "instructor_id": null,
+    "name": "Student Course 1793258259",
+    "student_id": 4,
+    "updated_at": "2026-10-29T07:17:39.867521"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2f314b9122d368184741c"
+    },
+    "id": 19,
+    "academic_term": null,
+    "code": "TP261",
+    "created_at": "2026-10-29T07:17:41.429282",
+    "description": "",
+    "instructor_id": 1,
+    "name": "Topic Test Course 1793258261",
+    "student_id": null,
+    "updated_at": "2026-10-29T07:17:41.429282"
+  },
+  {
+    "_id": {
+      "$oid": "6ae30c89b9122d368184d713"
+    },
+    "id": 20,
+    "academic_term": null,
+    "code": "BTS1101",
+    "created_at": "2026-10-29 08:35:09.171146",
+    "description": "",
+    "instructor_id": null,
+    "name": "Browser Test Subj 1793262908",
+    "student_id": 4,
+    "updated_at": "2026-10-29 08:35:09.171146"
+  },
+  {
+    "_id": {
+      "$oid": "6ae30c89b9122d368184d714"
+    },
+    "id": 21,
+    "academic_term": null,
+    "code": "BTS1102",
+    "created_at": "2026-10-29 08:40:17.188068",
+    "description": "",
+    "instructor_id": null,
+    "name": "Browser Test Subj 1793263216",
+    "student_id": 4,
+    "updated_at": "2026-10-29 08:40:17.188068"
+  }
+]

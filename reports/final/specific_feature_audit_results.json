@@ -1,0 +1,191 @@
+[
+  {
+    "id": "AUD-ADM-01",
+    "category": "Admin Module",
+    "name": "Student Visibility in Admin User Management",
+    "expected": "HTTP 200 with student user listed in admin directory",
+    "actual": "HTTP 200, found 1 students (including s.v.padmavathi2005@gmail.com)",
+    "status": "PASS",
+    "evidence": "Admin /api/users returned 1 student records from MongoDB Atlas"
+  },
+  {
+    "id": "AUD-ADM-02",
+    "category": "Admin Module",
+    "name": "Instructor-Student Mentor Assignments",
+    "expected": "HTTP 200 with mentor assignment directory",
+    "actual": "HTTP 200, found 1 mentor pairings in Atlas",
+    "status": "PASS",
+    "evidence": "Verified 1 persisted assignment records"
+  },
+  {
+    "id": "AUD-RBAC-01",
+    "category": "RBAC Security",
+    "name": "Student Blocked from Admin User Directory",
+    "expected": "HTTP 403 Forbidden",
+    "actual": "HTTP 403",
+    "status": "PASS",
+    "evidence": "Response body: Access restricted. Required roles: ['admin']. Your role: student"
+  },
+  {
+    "id": "AUD-RBAC-02",
+    "category": "RBAC Security",
+    "name": "Student Blocked from Admin Datasets API",
+    "expected": "HTTP 403 Forbidden",
+    "actual": "HTTP 403",
+    "status": "PASS",
+    "evidence": "Response body: Access restricted. Required roles: ['admin']. Your role: student"
+  },
+  {
+    "id": "AUD-RBAC-03",
+    "category": "RBAC Security",
+    "name": "Instructor Blocked from Admin User Directory",
+    "expected": "HTTP 403 Forbidden",
+    "actual": "HTTP 403",
+    "status": "PASS",
+    "evidence": "Response body: Access restricted. Required roles: ['admin']. Your role: instructor"
+  },
+  {
+    "id": "AUD-RBAC-04",
+    "category": "RBAC Security",
+    "name": "Student Chat Contact List Strictly Excludes Admins",
+    "expected": "HTTP 200 with 0 admin accounts visible to student",
+    "actual": "HTTP 200, 1 contacts visible, Admin included = False",
+    "status": "PASS",
+    "evidence": "Role boundary verified at database query filter level"
+  },
+  {
+    "id": "AUD-PDF-01",
+    "category": "Curriculum Analysis",
+    "name": "NLP Content & Key Concept Extraction",
+    "expected": "Key concepts extracted, readability metrics computed, extractive summary generated",
+    "actual": "Found 8 concepts, Flesch score = 13.1, Summary sentences = 344",
+    "status": "PASS",
+    "evidence": "Extracted concepts: ['Round Robin', 'Shortest Job First', 'Priority Scheduling']"
+  },
+  {
+    "id": "AUD-PDF-02",
+    "category": "Curriculum Analysis",
+    "name": "Automated Practice Question Generation from Material",
+    "expected": "Practice questions generated with options and designated answer key",
+    "actual": "Generated 4 grounded practice questions",
+    "status": "PASS",
+    "evidence": "Sample question: Define 'Round Robin' and explain its primary opera..."
+  },
+  {
+    "id": "AUD-ASS-01",
+    "category": "Assessments",
+    "name": "Assessment Question Schema Enforcement (DEF-005 Regression)",
+    "expected": "HTTP 400 Bad Request when questions array missing for quiz/exam",
+    "actual": "HTTP 400",
+    "status": "PASS",
+    "evidence": "Response error: Quizzes and examinations require at least one complete question with multiple-choice options."
+  },
+  {
+    "id": "AUD-ASS-02",
+    "category": "Assessments",
+    "name": "Student Available Assessments Listing",
+    "expected": "HTTP 200 returning student's active assignments/quizzes",
+    "actual": "HTTP 200, available count = 1",
+    "status": "PASS",
+    "evidence": "Retrieved 1 available assessments"
+  },
+  {
+    "id": "AUD-ASS-03",
+    "category": "Assessments",
+    "name": "Student Score History & Results Review",
+    "expected": "HTTP 200 with past score breakdown and percentages",
+    "actual": "HTTP 200, results count = 1",
+    "status": "PASS",
+    "evidence": "Retrieved 1 score records"
+  },
+  {
+    "id": "AUD-QZ-01",
+    "category": "AI Practice Quiz",
+    "name": "Student Practice Quiz History Endpoint",
+    "expected": "HTTP 200 OK returning practice history",
+    "actual": "HTTP 200",
+    "status": "PASS",
+    "evidence": "History count: 0"
+  },
+  {
+    "id": "AUD-QZ-02",
+    "category": "AI Practice Quiz",
+    "name": "AI Practice Quiz Generation & Schema Completeness",
+    "expected": "HTTP 200 with complete MCQ schema (question, >=2 options, answer)",
+    "actual": "HTTP 200, generated 5 questions (schema valid: True)",
+    "status": "PASS",
+    "evidence": "Generated question sample: Which traversal method of a Binary Searc..."
+  },
+  {
+    "id": "AUD-CHT-01",
+    "category": "Notifications",
+    "name": "Persistent Student Notifications Retrieval",
+    "expected": "HTTP 200 with notification list and unread count",
+    "actual": "HTTP 200, unread count = 0",
+    "status": "PASS",
+    "evidence": "Notifications retrieved: 12"
+  },
+  {
+    "id": "AUD-CHT-02",
+    "category": "Academic Chat",
+    "name": "Attachment Latency (DEF-003)",
+    "expected": "HTTP 200",
+    "actual": "No attachment message in DB",
+    "status": "NOT EXECUTED",
+    "evidence": "N/A"
+  },
+  {
+    "id": "AUD-DEF-04",
+    "category": "Academic Chat UI",
+    "name": "ArrowLeft Icon Import in Chat.jsx (DEF-004 Regression)",
+    "expected": "ArrowLeft imported cleanly from lucide-react",
+    "actual": "Present in imports: True",
+    "status": "PASS",
+    "evidence": "chat_jsx confirmed containing ArrowLeft import"
+  },
+  {
+    "id": "AUD-DEF-02",
+    "category": "Notifications UI",
+    "name": "Mobile Popover Inset Anchoring (DEF-002 Regression)",
+    "expected": "fixed inset-x-3 present to prevent left bleed",
+    "actual": "Present in CSS: True",
+    "status": "PASS",
+    "evidence": "NotificationDropdown.jsx confirmed using fixed inset-x-3 on mobile"
+  },
+  {
+    "id": "AUD-DEF-01",
+    "category": "Navigation UI",
+    "name": "Mobile Navbar Responsive Profile Popover (DEF-001 Regression)",
+    "expected": "isMobileMenuOpen and responsive grouping implemented",
+    "actual": "Implemented in Navbar: True",
+    "status": "PASS",
+    "evidence": "Navbar.jsx confirmed containing isMobileMenuOpen state and streamlined mobile layout"
+  },
+  {
+    "id": "AUD-ML-01",
+    "category": "Machine Learning",
+    "name": "Active Model Version Verification",
+    "expected": "Active model is v1.0.0-production-baseline (LogisticRegression)",
+    "actual": "Model tag: v1.0.0-production-baseline, Model class: LogisticRegression",
+    "status": "PASS",
+    "evidence": "Algorithm verified: LogisticRegression"
+  },
+  {
+    "id": "AUD-ML-02",
+    "category": "Machine Learning",
+    "name": "High-Achievement Input Classification (Low Risk)",
+    "expected": "predicted_difficulty == 'Low'",
+    "actual": "difficulty = 'Low', score = 0.0",
+    "status": "PASS",
+    "evidence": "Probabilities: Low=1.0, Mod=0.0, High=0.0"
+  },
+  {
+    "id": "AUD-ML-03",
+    "category": "Machine Learning",
+    "name": "Struggling Learner Input Classification (High Risk)",
+    "expected": "predicted_difficulty == 'High'",
+    "actual": "difficulty = 'High', score = 1.0",
+    "status": "PASS",
+    "evidence": "Probabilities: Low=0.0, Mod=0.0, High=1.0"
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "completed_at": "2026-10-30T04:30:12.391722",
+  "metrics": {
+    "student_instructor_assignments_deleted": 1,
+    "subjects_deleted": 40,
+    "topics_deleted": 35,
+    "topic_materials_deleted": 0,
+    "assessments_deleted": 11,
+    "student_assessment_results_deleted": 21,
+    "practice_quiz_attempts_deleted": 2,
+    "practice_quiz_sessions_deleted": 2,
+    "prediction_records_deleted": 34,
+    "study_recommendations_deleted": 21,
+    "conversation_participants_deleted": 37,
+    "conversations_deleted": 18,
+    "chat_messages_deleted": 19,
+    "notifications_deleted": 30,
+    "password_reset_otps_deleted": 0,
+    "instructor_alerts_deleted": 7,
+    "alert_follow_ups_deleted": 1,
+    "users_deleted": 43
+  },
+  "remaining_users": [
+    {
+      "id": 8,
+      "name": "Padmavathi 2005",
+      "role": "student",
+      "email": "s.v.padmavathi2005@gmail.com"
+    },
+    {
+      "id": 35,
+      "name": "Sai Nikhil Kotha",
+      "role": "admin",
+      "email": "sainikhil.kotha44@gmail.com"
+    },
+    {
+      "id": 26,
+      "name": "Jaya",
+      "role": "instructor",
+      "email": "s.v.jayabharathi1979@gmail.com"
+    }
+  ],
+  "preserved_assignment_2": {
+    "id": 2,
+    "student_id": 8,
+    "instructor_id": 26,
+    "assigned_by_id": 35,
+    "original_assigned_by_id": 1,
+    "notes": "Official Cryptography & Network Security Course Mentor | Originally provisioned by System Administrator (ID 1). Current active administration under Sai Nikhil Kotha (ID 35)."
+  }
+}

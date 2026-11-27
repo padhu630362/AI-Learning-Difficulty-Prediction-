@@ -1,0 +1,22 @@
+[
+  {
+    "_id": "6ae35555b9122d368185bad9",
+    "id": 1,
+    "assigned_by_id": 1,
+    "created_at": "2026-10-29T14:16:53.801374",
+    "instructor_id": 2,
+    "notes": "Assigned academic mentor for algorithmic specialization.",
+    "student_id": 4,
+    "updated_at": "2026-10-29T14:16:53.837070"
+  },
+  {
+    "_id": "6ae40756b9122d368187caf6",
+    "id": 2,
+    "assigned_by_id": 1,
+    "created_at": "2026-10-30T02:56:24.500881",
+    "instructor_id": 26,
+    "notes": "Official Cryptography & Network Security Course Mentor",
+    "student_id": 8,
+    "updated_at": "2026-10-30T02:56:24.530308"
+  }
+]

@@ -31,6 +31,11 @@ def get_dataset_details(dataset_id):
 
     # Read preview rows
     file_path = os.path.join(current_app.config['UPLOAD_FOLDER'], dataset.filename)
+    if not os.path.exists(file_path):
+        file_path = os.path.join(current_app.config['DATA_FOLDER'], dataset.filename)
+    if not os.path.exists(file_path):
+        file_path = os.path.join(current_app.config['DATA_FOLDER'], dataset.original_name)
+
     preview = []
     if os.path.exists(file_path):
         try:

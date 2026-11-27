@@ -1,0 +1,68 @@
+[
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf437502"
+    },
+    "id": 1,
+    "filename": "learning_difficulty_dataset.csv",
+    "original_name": "learning_difficulty_dataset.csv",
+    "row_count": 3000,
+    "column_count": 11,
+    "columns_list": [
+      "quiz_score",
+      "assignment_score",
+      "exam_score",
+      "study_time_weekly",
+      "attendance_rate",
+      "attempt_count",
+      "repeated_errors_count",
+      "previous_topic_score",
+      "learning_pace_gap",
+      "topic_difficulty_level",
+      "difficulty_category"
+    ],
+    "validation_status": "valid",
+    "validation_details": null,
+    "is_active_training_set": 1,
+    "uploaded_by": 1,
+    "created_at": "2026-10-26 09:07:01.762458"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf437503"
+    },
+    "id": 2,
+    "filename": "uci_student_difficulty_dataset.csv",
+    "original_name": "UCI Student Performance Benchmark Dataset (Cortez & Silva 2008)",
+    "row_count": 1044,
+    "column_count": 11,
+    "columns_list": [
+      "quiz_score",
+      "assignment_score",
+      "exam_score",
+      "study_time_weekly",
+      "attendance_rate",
+      "attempt_count",
+      "repeated_errors_count",
+      "previous_topic_score",
+      "learning_pace_gap",
+      "topic_difficulty_level",
+      "difficulty_category"
+    ],
+    "validation_status": "valid",
+    "validation_details": {
+      "source": "UCI Machine Learning Repository (https://archive.ics.uci.edu/dataset/320/student+performance)",
+      "license": "CC BY 4.0",
+      "class_distribution": {
+        "Moderate": 520,
+        "Low": 294,
+        "High": 230
+      },
+      "duplicate_rows": 160,
+      "missing_values": 0
+    },
+    "is_active_training_set": 0,
+    "uploaded_by": null,
+    "created_at": "2026-10-28 09:20:26.676467"
+  }
+]

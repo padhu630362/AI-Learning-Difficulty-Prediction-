@@ -1,0 +1,291 @@
+[
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374cf"
+    },
+    "id": 1,
+    "student_id": 4,
+    "assessment_id": 1,
+    "marks_obtained": 19.0,
+    "percentage": 95.0,
+    "study_time_minutes": 120.0,
+    "attempt_count": 1,
+    "repeated_errors_count": 0,
+    "completion_status": "completed",
+    "remarks": null,
+    "submission_date": "2026-10-26",
+    "created_at": "2026-10-26 09:07:01.650932"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374d0"
+    },
+    "id": 2,
+    "student_id": 4,
+    "assessment_id": 2,
+    "marks_obtained": 92.0,
+    "percentage": 92.0,
+    "study_time_minutes": 300.0,
+    "attempt_count": 1,
+    "repeated_errors_count": 1,
+    "completion_status": "completed",
+    "remarks": null,
+    "submission_date": "2026-10-26",
+    "created_at": "2026-10-26 09:07:01.650932"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374d1"
+    },
+    "id": 3,
+    "student_id": 4,
+    "assessment_id": 3,
+    "marks_obtained": 24.0,
+    "percentage": 96.0,
+    "study_time_minutes": 140.0,
+    "attempt_count": 1,
+    "repeated_errors_count": 0,
+    "completion_status": "completed",
+    "remarks": null,
+    "submission_date": "2026-10-26",
+    "created_at": "2026-10-26 09:07:01.650932"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374d2"
+    },
+    "id": 4,
+    "student_id": 4,
+    "assessment_id": 4,
+    "marks_obtained": 88.0,
+    "percentage": 88.0,
+    "study_time_minutes": 420.0,
+    "attempt_count": 1,
+    "repeated_errors_count": 1,
+    "completion_status": "completed",
+    "remarks": null,
+    "submission_date": "2026-10-26",
+    "created_at": "2026-10-26 09:07:01.650932"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374d3"
+    },
+    "id": 5,
+    "student_id": 4,
+    "assessment_id": 5,
+    "marks_obtained": 28.0,
+    "percentage": 93.3,
+    "study_time_minutes": 90.0,
+    "attempt_count": 1,
+    "repeated_errors_count": 0,
+    "completion_status": "completed",
+    "remarks": null,
+    "submission_date": "2026-10-26",
+    "created_at": "2026-10-26 09:07:01.650932"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374d4"
+    },
+    "id": 6,
+    "student_id": 5,
+    "assessment_id": 1,
+    "marks_obtained": 15.0,
+    "percentage": 75.0,
+    "study_time_minutes": 90.0,
+    "attempt_count": 1,
+    "repeated_errors_count": 2,
+    "completion_status": "completed",
+    "remarks": null,
+    "submission_date": "2026-10-26",
+    "created_at": "2026-10-26 09:07:01.650932"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374d5"
+    },
+    "id": 7,
+    "student_id": 5,
+    "assessment_id": 2,
+    "marks_obtained": 70.0,
+    "percentage": 70.0,
+    "study_time_minutes": 180.0,
+    "attempt_count": 2,
+    "repeated_errors_count": 3,
+    "completion_status": "completed",
+    "remarks": null,
+    "submission_date": "2026-10-26",
+    "created_at": "2026-10-26 09:07:01.650932"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374d6"
+    },
+    "id": 8,
+    "student_id": 5,
+    "assessment_id": 3,
+    "marks_obtained": 16.0,
+    "percentage": 64.0,
+    "study_time_minutes": 110.0,
+    "attempt_count": 2,
+    "repeated_errors_count": 2,
+    "completion_status": "completed",
+    "remarks": null,
+    "submission_date": "2026-10-26",
+    "created_at": "2026-10-26 09:07:01.650932"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374d7"
+    },
+    "id": 9,
+    "student_id": 5,
+    "assessment_id": 4,
+    "marks_obtained": 68.0,
+    "percentage": 68.0,
+    "study_time_minutes": 250.0,
+    "attempt_count": 1,
+    "repeated_errors_count": 3,
+    "completion_status": "completed",
+    "remarks": null,
+    "submission_date": "2026-10-26",
+    "created_at": "2026-10-26 09:07:01.650932"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374d8"
+    },
+    "id": 10,
+    "student_id": 6,
+    "assessment_id": 1,
+    "marks_obtained": 13.0,
+    "percentage": 65.0,
+    "study_time_minutes": 70.0,
+    "attempt_count": 2,
+    "repeated_errors_count": 3,
+    "completion_status": "completed",
+    "remarks": null,
+    "submission_date": "2026-10-26",
+    "created_at": "2026-10-26 09:07:01.650932"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374d9"
+    },
+    "id": 11,
+    "student_id": 6,
+    "assessment_id": 2,
+    "marks_obtained": 52.0,
+    "percentage": 52.0,
+    "study_time_minutes": 120.0,
+    "attempt_count": 3,
+    "repeated_errors_count": 5,
+    "completion_status": "completed",
+    "remarks": null,
+    "submission_date": "2026-10-26",
+    "created_at": "2026-10-26 09:07:01.650932"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374da"
+    },
+    "id": 12,
+    "student_id": 6,
+    "assessment_id": 3,
+    "marks_obtained": 10.0,
+    "percentage": 40.0,
+    "study_time_minutes": 60.0,
+    "attempt_count": 3,
+    "repeated_errors_count": 6,
+    "completion_status": "completed",
+    "remarks": null,
+    "submission_date": "2026-10-26",
+    "created_at": "2026-10-26 09:07:01.650932"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374db"
+    },
+    "id": 13,
+    "student_id": 6,
+    "assessment_id": 4,
+    "marks_obtained": 38.0,
+    "percentage": 38.0,
+    "study_time_minutes": 150.0,
+    "attempt_count": 2,
+    "repeated_errors_count": 7,
+    "completion_status": "completed",
+    "remarks": null,
+    "submission_date": "2026-10-26",
+    "created_at": "2026-10-26 09:07:01.650932"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374dc"
+    },
+    "id": 14,
+    "student_id": 7,
+    "assessment_id": 1,
+    "marks_obtained": 14.0,
+    "percentage": 70.0,
+    "study_time_minutes": 80.0,
+    "attempt_count": 1,
+    "repeated_errors_count": 1,
+    "completion_status": "completed",
+    "remarks": null,
+    "submission_date": "2026-10-26",
+    "created_at": "2026-10-26 09:07:01.650932"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374dd"
+    },
+    "id": 15,
+    "student_id": 7,
+    "assessment_id": 2,
+    "marks_obtained": 62.0,
+    "percentage": 62.0,
+    "study_time_minutes": 140.0,
+    "attempt_count": 2,
+    "repeated_errors_count": 3,
+    "completion_status": "completed",
+    "remarks": null,
+    "submission_date": "2026-10-26",
+    "created_at": "2026-10-26 09:07:01.650932"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374de"
+    },
+    "id": 16,
+    "student_id": 7,
+    "assessment_id": 5,
+    "marks_obtained": 27.0,
+    "percentage": 90.0,
+    "study_time_minutes": 160.0,
+    "attempt_count": 1,
+    "repeated_errors_count": 1,
+    "completion_status": "completed",
+    "remarks": null,
+    "submission_date": "2026-10-26",
+    "created_at": "2026-10-26 09:07:01.650932"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374df"
+    },
+    "id": 17,
+    "student_id": 7,
+    "assessment_id": 6,
+    "marks_obtained": 44.0,
+    "percentage": 88.0,
+    "study_time_minutes": 200.0,
+    "attempt_count": 1,
+    "repeated_errors_count": 1,
+    "completion_status": "completed",
+    "remarks": null,
+    "submission_date": "2026-10-26",
+    "created_at": "2026-10-26 09:07:01.650932"
+  }
+]

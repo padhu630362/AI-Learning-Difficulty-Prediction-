@@ -1,0 +1,581 @@
+[
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374e9"
+    },
+    "id": 1,
+    "student_id": 6,
+    "subject_id": 1,
+    "topic_id": 1,
+    "predicted_difficulty": "High",
+    "difficulty_score": 0.9459,
+    "probability_low": 0.0,
+    "probability_moderate": 0.1081,
+    "probability_high": 0.8919,
+    "contributing_factors": [
+      {
+        "feature": "previous_topic_score",
+        "impact": "High Risk",
+        "description": "Prerequisite topic score (48.8%) indicates foundational gap."
+      }
+    ],
+    "model_version": "v1.0.0-production-baseline",
+    "created_at": "2026-10-26 09:07:07.528693"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374ea"
+    },
+    "id": 2,
+    "student_id": 6,
+    "subject_id": 1,
+    "topic_id": 2,
+    "predicted_difficulty": "High",
+    "difficulty_score": 0.9967,
+    "probability_low": 0.0,
+    "probability_moderate": 0.0066,
+    "probability_high": 0.9934,
+    "contributing_factors": [
+      {
+        "feature": "quiz_score",
+        "impact": "High Risk",
+        "description": "Quiz performance is critically low (48.8%), reflecting conceptual difficulty."
+      },
+      {
+        "feature": "repeated_errors_count",
+        "impact": "High Risk",
+        "description": "Repeated mistakes count (5) indicates recurring misconceptions."
+      },
+      {
+        "feature": "attempt_count",
+        "impact": "Moderate Risk",
+        "description": "Multiple re-attempts (3) required to complete tasks."
+      }
+    ],
+    "model_version": "v1.0.0-production-baseline",
+    "created_at": "2026-10-26 09:07:07.592504"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374eb"
+    },
+    "id": 3,
+    "student_id": 6,
+    "subject_id": 1,
+    "topic_id": 3,
+    "predicted_difficulty": "High",
+    "difficulty_score": 1.0,
+    "probability_low": 0.0,
+    "probability_moderate": 0.0,
+    "probability_high": 1.0,
+    "contributing_factors": [
+      {
+        "feature": "quiz_score",
+        "impact": "High Risk",
+        "description": "Quiz performance is critically low (40.0%), reflecting conceptual difficulty."
+      },
+      {
+        "feature": "repeated_errors_count",
+        "impact": "High Risk",
+        "description": "Repeated mistakes count (6) indicates recurring misconceptions."
+      },
+      {
+        "feature": "attempt_count",
+        "impact": "Moderate Risk",
+        "description": "Multiple re-attempts (3) required to complete tasks."
+      }
+    ],
+    "model_version": "v1.0.0-production-baseline",
+    "created_at": "2026-10-26 09:07:07.674136"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374ec"
+    },
+    "id": 4,
+    "student_id": 6,
+    "subject_id": 1,
+    "topic_id": 4,
+    "predicted_difficulty": "High",
+    "difficulty_score": 0.9989,
+    "probability_low": 0.0,
+    "probability_moderate": 0.0023,
+    "probability_high": 0.9977,
+    "contributing_factors": [
+      {
+        "feature": "quiz_score",
+        "impact": "High Risk",
+        "description": "Quiz performance is critically low (48.8%), reflecting conceptual difficulty."
+      },
+      {
+        "feature": "repeated_errors_count",
+        "impact": "High Risk",
+        "description": "Repeated mistakes count (7) indicates recurring misconceptions."
+      },
+      {
+        "feature": "previous_topic_score",
+        "impact": "High Risk",
+        "description": "Prerequisite topic score (40.0%) indicates foundational gap."
+      }
+    ],
+    "model_version": "v1.0.0-production-baseline",
+    "created_at": "2026-10-26 09:07:07.732839"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374ed"
+    },
+    "id": 5,
+    "student_id": 4,
+    "subject_id": 1,
+    "topic_id": 1,
+    "predicted_difficulty": "Low",
+    "difficulty_score": 0.0,
+    "probability_low": 1.0,
+    "probability_moderate": 0.0,
+    "probability_high": 0.0,
+    "contributing_factors": [
+      {
+        "feature": "overall_stability",
+        "impact": "Low Risk",
+        "description": "Student assessment scores, attempt frequency, and study habits align with good understanding."
+      }
+    ],
+    "model_version": "v1.0.0-production-baseline",
+    "created_at": "2026-10-26 09:07:07.770608"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374ee"
+    },
+    "id": 6,
+    "student_id": 4,
+    "subject_id": 1,
+    "topic_id": 2,
+    "predicted_difficulty": "Low",
+    "difficulty_score": 0.0,
+    "probability_low": 1.0,
+    "probability_moderate": 0.0,
+    "probability_high": 0.0,
+    "contributing_factors": [
+      {
+        "feature": "overall_stability",
+        "impact": "Low Risk",
+        "description": "Student assessment scores, attempt frequency, and study habits align with good understanding."
+      }
+    ],
+    "model_version": "v1.0.0-production-baseline",
+    "created_at": "2026-10-26 09:07:07.815711"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374ef"
+    },
+    "id": 7,
+    "student_id": 4,
+    "subject_id": 1,
+    "topic_id": 3,
+    "predicted_difficulty": "Low",
+    "difficulty_score": 0.0,
+    "probability_low": 1.0,
+    "probability_moderate": 0.0,
+    "probability_high": 0.0,
+    "contributing_factors": [
+      {
+        "feature": "overall_stability",
+        "impact": "Low Risk",
+        "description": "Student assessment scores, attempt frequency, and study habits align with good understanding."
+      }
+    ],
+    "model_version": "v1.0.0-production-baseline",
+    "created_at": "2026-10-26 09:07:07.851299"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374f0"
+    },
+    "id": 8,
+    "student_id": 4,
+    "subject_id": 1,
+    "topic_id": 4,
+    "predicted_difficulty": "Low",
+    "difficulty_score": 0.0,
+    "probability_low": 1.0,
+    "probability_moderate": 0.0,
+    "probability_high": 0.0,
+    "contributing_factors": [
+      {
+        "feature": "overall_stability",
+        "impact": "Low Risk",
+        "description": "Student assessment scores, attempt frequency, and study habits align with good understanding."
+      }
+    ],
+    "model_version": "v1.0.0-production-baseline",
+    "created_at": "2026-10-26 09:07:07.888503"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374f1"
+    },
+    "id": 9,
+    "student_id": 5,
+    "subject_id": 1,
+    "topic_id": 1,
+    "predicted_difficulty": "Low",
+    "difficulty_score": 0.156,
+    "probability_low": 0.6881,
+    "probability_moderate": 0.3119,
+    "probability_high": 0.0001,
+    "contributing_factors": [
+      {
+        "feature": "overall_stability",
+        "impact": "Low Risk",
+        "description": "Student assessment scores, attempt frequency, and study habits align with good understanding."
+      }
+    ],
+    "model_version": "v1.0.0-production-baseline",
+    "created_at": "2026-10-26 09:07:07.926431"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374f2"
+    },
+    "id": 10,
+    "student_id": 5,
+    "subject_id": 1,
+    "topic_id": 2,
+    "predicted_difficulty": "Low",
+    "difficulty_score": 0.1726,
+    "probability_low": 0.6549,
+    "probability_moderate": 0.3451,
+    "probability_high": 0.0001,
+    "contributing_factors": [
+      {
+        "feature": "overall_stability",
+        "impact": "Low Risk",
+        "description": "Student assessment scores, attempt frequency, and study habits align with good understanding."
+      }
+    ],
+    "model_version": "v1.0.0-production-baseline",
+    "created_at": "2026-10-26 09:07:07.964726"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374f3"
+    },
+    "id": 11,
+    "student_id": 6,
+    "subject_id": 1,
+    "topic_id": 3,
+    "predicted_difficulty": "High",
+    "difficulty_score": 1.0,
+    "probability_low": 0.0,
+    "probability_moderate": 0.0,
+    "probability_high": 1.0,
+    "contributing_factors": [
+      {
+        "feature": "quiz_score",
+        "impact": "High Risk",
+        "description": "Quiz performance is critically low (40.0%), reflecting conceptual difficulty."
+      },
+      {
+        "feature": "repeated_errors_count",
+        "impact": "High Risk",
+        "description": "Repeated mistakes count (6) indicates recurring misconceptions."
+      },
+      {
+        "feature": "attempt_count",
+        "impact": "Moderate Risk",
+        "description": "Multiple re-attempts (3) required to complete tasks."
+      }
+    ],
+    "model_version": "v1.0.0-production-baseline",
+    "created_at": "2026-10-28 09:30:45.674752"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374f4"
+    },
+    "id": 12,
+    "student_id": 6,
+    "subject_id": 1,
+    "topic_id": 3,
+    "predicted_difficulty": "High",
+    "difficulty_score": 1.0,
+    "probability_low": 0.0,
+    "probability_moderate": 0.0,
+    "probability_high": 1.0,
+    "contributing_factors": [
+      {
+        "feature": "quiz_score",
+        "impact": "High Risk",
+        "description": "Quiz performance is critically low (40.0%), reflecting conceptual difficulty."
+      },
+      {
+        "feature": "repeated_errors_count",
+        "impact": "High Risk",
+        "description": "Repeated mistakes count (6) indicates recurring misconceptions."
+      },
+      {
+        "feature": "attempt_count",
+        "impact": "Moderate Risk",
+        "description": "Multiple re-attempts (3) required to complete tasks."
+      }
+    ],
+    "model_version": "v1.0.0-production-baseline",
+    "created_at": "2026-10-28 09:32:40.238528"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374f5"
+    },
+    "id": 13,
+    "student_id": 4,
+    "subject_id": 1,
+    "topic_id": 1,
+    "predicted_difficulty": "Low",
+    "difficulty_score": 0.0,
+    "probability_low": 1.0,
+    "probability_moderate": 0.0,
+    "probability_high": 0.0,
+    "contributing_factors": [
+      {
+        "feature": "overall_stability",
+        "impact": "Low Risk",
+        "description": "Student assessment scores, attempt frequency, and study habits align with good understanding."
+      }
+    ],
+    "model_version": "v1.0.0-production-baseline",
+    "created_at": "2026-10-29 03:01:52.572096"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374f6"
+    },
+    "id": 14,
+    "student_id": 4,
+    "subject_id": 1,
+    "topic_id": 1,
+    "predicted_difficulty": "Low",
+    "difficulty_score": 0.0,
+    "probability_low": 1.0,
+    "probability_moderate": 0.0,
+    "probability_high": 0.0,
+    "contributing_factors": [
+      {
+        "feature": "overall_stability",
+        "impact": "Low Risk",
+        "description": "Student assessment scores, attempt frequency, and study habits align with good understanding."
+      }
+    ],
+    "model_version": "v1.0.0-production-baseline",
+    "created_at": "2026-10-29 03:02:29.711368"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374f7"
+    },
+    "id": 15,
+    "student_id": 4,
+    "subject_id": 1,
+    "topic_id": 1,
+    "predicted_difficulty": "Low",
+    "difficulty_score": 0.0,
+    "probability_low": 1.0,
+    "probability_moderate": 0.0,
+    "probability_high": 0.0,
+    "contributing_factors": [
+      {
+        "feature": "overall_stability",
+        "impact": "Low Risk",
+        "description": "Student assessment scores, attempt frequency, and study habits align with good understanding."
+      }
+    ],
+    "model_version": "v1.0.0-production-baseline",
+    "created_at": "2026-10-29 03:02:58.576869"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374f8"
+    },
+    "id": 16,
+    "student_id": 4,
+    "subject_id": 1,
+    "topic_id": 1,
+    "predicted_difficulty": "Low",
+    "difficulty_score": 0.0,
+    "probability_low": 1.0,
+    "probability_moderate": 0.0,
+    "probability_high": 0.0,
+    "contributing_factors": [
+      {
+        "feature": "overall_stability",
+        "impact": "Low Risk",
+        "description": "Student assessment scores, attempt frequency, and study habits align with good understanding."
+      }
+    ],
+    "model_version": "v1.0.0-production-baseline",
+    "created_at": "2026-10-29 03:03:35.587254"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374f9"
+    },
+    "id": 17,
+    "student_id": 4,
+    "subject_id": 1,
+    "topic_id": 1,
+    "predicted_difficulty": "Low",
+    "difficulty_score": 0.0,
+    "probability_low": 1.0,
+    "probability_moderate": 0.0,
+    "probability_high": 0.0,
+    "contributing_factors": [
+      {
+        "feature": "overall_stability",
+        "impact": "Low Risk",
+        "description": "Student assessment scores, attempt frequency, and study habits align with good understanding."
+      }
+    ],
+    "model_version": "v1.0.0-production-baseline",
+    "created_at": "2026-10-29 03:04:22.872228"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374fa"
+    },
+    "id": 18,
+    "student_id": 4,
+    "subject_id": 1,
+    "topic_id": 1,
+    "predicted_difficulty": "Low",
+    "difficulty_score": 0.0,
+    "probability_low": 1.0,
+    "probability_moderate": 0.0,
+    "probability_high": 0.0,
+    "contributing_factors": [
+      {
+        "feature": "overall_stability",
+        "impact": "Low Risk",
+        "description": "Student assessment scores, attempt frequency, and study habits align with good understanding."
+      }
+    ],
+    "model_version": "v1.0.0-production-baseline",
+    "created_at": "2026-10-29 03:04:49.078500"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374fb"
+    },
+    "id": 19,
+    "student_id": 4,
+    "subject_id": 1,
+    "topic_id": 1,
+    "predicted_difficulty": "Low",
+    "difficulty_score": 0.0,
+    "probability_low": 1.0,
+    "probability_moderate": 0.0,
+    "probability_high": 0.0,
+    "contributing_factors": [
+      {
+        "feature": "overall_stability",
+        "impact": "Low Risk",
+        "description": "Student assessment scores, attempt frequency, and study habits align with good understanding."
+      }
+    ],
+    "model_version": "v1.0.0-production-baseline",
+    "created_at": "2026-10-29 03:05:54.324604"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374fc"
+    },
+    "id": 20,
+    "student_id": 4,
+    "subject_id": 1,
+    "topic_id": 1,
+    "predicted_difficulty": "Low",
+    "difficulty_score": 0.0,
+    "probability_low": 1.0,
+    "probability_moderate": 0.0,
+    "probability_high": 0.0,
+    "contributing_factors": [
+      {
+        "feature": "overall_stability",
+        "impact": "Low Risk",
+        "description": "Student assessment scores, attempt frequency, and study habits align with good understanding."
+      }
+    ],
+    "model_version": "v1.0.0-production-baseline",
+    "created_at": "2026-10-29 03:08:28.909321"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374fd"
+    },
+    "id": 21,
+    "student_id": 4,
+    "subject_id": 1,
+    "topic_id": 1,
+    "predicted_difficulty": "Low",
+    "difficulty_score": 0.0,
+    "probability_low": 1.0,
+    "probability_moderate": 0.0,
+    "probability_high": 0.0,
+    "contributing_factors": [
+      {
+        "feature": "overall_stability",
+        "impact": "Low Risk",
+        "description": "Student assessment scores, attempt frequency, and study habits align with good understanding."
+      }
+    ],
+    "model_version": "v1.0.0-production-baseline",
+    "created_at": "2026-10-29 05:40:41.859497"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dd0bb9122d3681842ea7"
+    },
+    "id": 22,
+    "contributing_factors": [
+      {
+        "feature": "overall_stability",
+        "impact": "Low Risk",
+        "description": "Student assessment scores, attempt frequency, and study habits align with good understanding."
+      }
+    ],
+    "created_at": "2026-10-29T05:43:40.014633",
+    "difficulty_score": 0.0,
+    "model_version": "v1.0.0-production-baseline",
+    "predicted_difficulty": "Low",
+    "probability_high": 0.0,
+    "probability_low": 1.0,
+    "probability_moderate": 0.0,
+    "student_id": 4,
+    "subject_id": 1,
+    "topic_id": 1
+  },
+  {
+    "_id": {
+      "$oid": "6ae2e395b9122d3681843f32"
+    },
+    "id": 23,
+    "contributing_factors": [
+      {
+        "feature": "overall_stability",
+        "impact": "Low Risk",
+        "description": "Student assessment scores, attempt frequency, and study habits align with good understanding."
+      }
+    ],
+    "created_at": "2026-10-29T06:11:34.169788",
+    "difficulty_score": 0.0,
+    "model_version": "v1.0.0-production-baseline",
+    "predicted_difficulty": "Low",
+    "probability_high": 0.0,
+    "probability_low": 1.0,
+    "probability_moderate": 0.0,
+    "student_id": 4,
+    "subject_id": 1,
+    "topic_id": 1
+  }
+]

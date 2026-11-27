@@ -228,11 +228,106 @@ class UCIFeatureAdapter(BaseFeatureAdapter):
 
         return adapted, metadata
 
+
+class OULADFeatureAdapter(BaseFeatureAdapter):
+    """
+    Candidate adapter for 'oulad_candidate_v1' (Trained on Open University Learning Analytics Dataset).
+
+    Harmonizes live LMS telemetry with the 20-feature OULAD early-risk schema (Cutoff Day 60).
+    Explicitly documents proxy mappings, demographic defaults, and missing granular features
+    (e.g., repeated error misconceptions, physical attendance) without fabricating student records.
+    """
+
+    def transform_features(self, feature_dict: Dict[str, Any], context: Dict[str, Any] = None) -> Tuple[Dict[str, Any], Dict[str, Any]]:
+        raw = dict(feature_dict)
+        adapted = {}
+        warnings = []
+        semantic_flags = []
+
+        # 1. Academic Performance & Assessments
+        quiz_score = raw.get('quiz_score', 75.0)
+        assignment_score = raw.get('assignment_score', 70.0)
+        try:
+            q_val = float(quiz_score) if quiz_score is not None else 75.0
+            a_val = float(assignment_score) if assignment_score is not None else 70.0
+            avg_score = (q_val + a_val) / 2.0
+        except (TypeError, ValueError):
+            avg_score = 70.0
+
+        adapted['early_avg_score'] = avg_score
+        adapted['early_weighted_score'] = (avg_score * 20.0) / 100.0  # approximate 20% weight at Day 60
+        adapted['early_assessments_count'] = 2.0 if (quiz_score is not None and assignment_score is not None) else 1.0
+        adapted['has_submitted_early'] = 1
+
+        # 2. Learning Pace Gap -> Submission Lag
+        raw_lag = raw.get('learning_pace_gap')
+        if raw_lag is not None:
+            try:
+                adapted['early_submission_lag'] = float(raw_lag)
+                semantic_flags.append('pace_gap_mapped_to_submission_lag')
+            except (TypeError, ValueError):
+                adapted['early_submission_lag'] = 0.0
+        else:
+            adapted['early_submission_lag'] = 0.0
+
+        # 3. Study Time & Attendance -> VLE Clicks & Active Days Proxy
+        raw_hours = raw.get('study_time_weekly', 8.0)
+        try:
+            h = float(raw_hours) if raw_hours is not None else 8.0
+        except (TypeError, ValueError):
+            h = 8.0
+
+        # In OULAD, ~4 active days/week and ~30 clicks/day at 60 days
+        adapted['early_active_days'] = min(max(h * 2.0, 1.0), 50.0)
+        adapted['early_vle_clicks'] = min(max(h * 35.0, 10.0), 3000.0)
+        adapted['pre_course_clicks'] = min(max(h * 5.0, 0.0), 300.0)
+        adapted['latest_interaction_day'] = 58.0  # actively engaged near cutoff
+        adapted['has_vle_interaction'] = 1
+        semantic_flags.append('study_hours_approximated_as_vle_activity')
+
+        # 4. Academic History
+        raw_attempts = raw.get('attempt_count', 1)
+        try:
+            att = int(raw_attempts) if raw_attempts is not None else 1
+            adapted['num_of_prev_attempts'] = max(att - 1, 0)
+        except (TypeError, ValueError):
+            adapted['num_of_prev_attempts'] = 0
+
+        adapted['studied_credits'] = 60
+        adapted['date_registration'] = -30.0
+
+        # 5. Demographics (Contextual or default)
+        adapted['code_module'] = raw.get('code_module', 'BBB')
+        adapted['gender'] = raw.get('gender', 'M')
+        adapted['region'] = raw.get('region', 'South Region')
+        adapted['highest_education'] = raw.get('highest_education', 'A Level or Equivalent')
+        adapted['imd_band'] = raw.get('imd_band', '50-60%')
+        adapted['age_band'] = raw.get('age_band', '0-35')
+        adapted['disability'] = raw.get('disability', 'N')
+
+        # Domain boundary notes
+        warnings.append("OULAD model operates on course-enrollment level academic risk, not individual topic difficulty.")
+        warnings.append("Physical attendance and repeated item errors have no direct OULAD counterpart and are substituted via engagement proxies.")
+
+        metadata = {
+            'adapter_applied': True,
+            'adapter_name': 'OULADFeatureAdapter',
+            'target_model_version': 'oulad_candidate_v1',
+            'warnings': warnings,
+            'semantic_flags': semantic_flags,
+            'raw_features_summary': {k: raw.get(k) for k in ['quiz_score', 'assignment_score', 'study_time_weekly', 'learning_pace_gap']},
+            'adapted_features_summary': {k: adapted.get(k) for k in ['early_avg_score', 'early_vle_clicks', 'early_active_days', 'early_submission_lag']}
+        }
+
+        return adapted, metadata
+
+
 # -----------------------------------------------------------------------------
 # Adapter Registry & Factory Function
 # -----------------------------------------------------------------------------
 ADAPTER_REGISTRY = {
-    'uci_student_perf_v1': UCIFeatureAdapter
+    'uci_student_perf_v1': UCIFeatureAdapter,
+    'oulad_candidate_v1': OULADFeatureAdapter
 }
 
 def get_feature_adapter(version_tag: str) -> BaseFeatureAdapter:

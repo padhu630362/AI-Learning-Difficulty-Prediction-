@@ -1,0 +1,219 @@
+[
+  {
+    "_id": "6ae2dc90f789640faf437534",
+    "id": 1,
+    "conversation_id": 1,
+    "sender_id": 2,
+    "content": "Hello Student, your Atlas assessment is ready.",
+    "is_read": 0,
+    "created_at": "2026-10-29 02:59:52.320360"
+  },
+  {
+    "_id": "6ae2dc90f789640faf437535",
+    "id": 2,
+    "conversation_id": 2,
+    "sender_id": 2,
+    "content": "Hello Student, your Atlas assessment is ready.",
+    "is_read": 0,
+    "created_at": "2026-10-29 03:01:52.133088"
+  },
+  {
+    "_id": "6ae2dc90f789640faf437536",
+    "id": 3,
+    "conversation_id": 3,
+    "sender_id": 2,
+    "content": "Hello Student, your Atlas assessment is ready.",
+    "is_read": 0,
+    "created_at": "2026-10-29 03:02:29.178269"
+  },
+  {
+    "_id": "6ae2dc90f789640faf437537",
+    "id": 4,
+    "conversation_id": 4,
+    "sender_id": 2,
+    "content": "Hello Student, your Atlas assessment is ready.",
+    "is_read": 0,
+    "created_at": "2026-10-29 03:02:58.088919"
+  },
+  {
+    "_id": "6ae2dc90f789640faf437538",
+    "id": 5,
+    "conversation_id": 5,
+    "sender_id": 2,
+    "content": "Hello Student, your Atlas assessment is ready.",
+    "is_read": 0,
+    "created_at": "2026-10-29 03:03:35.080291"
+  },
+  {
+    "_id": "6ae2dc90f789640faf437539",
+    "id": 6,
+    "conversation_id": 6,
+    "sender_id": 2,
+    "content": "Hello Student, your Atlas assessment is ready.",
+    "is_read": 0,
+    "created_at": "2026-10-29 03:04:22.197988"
+  },
+  {
+    "_id": "6ae2dc90f789640faf43753a",
+    "id": 7,
+    "conversation_id": 7,
+    "sender_id": 2,
+    "content": "Hello Student, your Atlas assessment is ready.",
+    "is_read": 0,
+    "created_at": "2026-10-29 03:04:48.562015"
+  },
+  {
+    "_id": "6ae2dc90f789640faf43753b",
+    "id": 8,
+    "conversation_id": 8,
+    "sender_id": 2,
+    "content": "Hello Student, your Atlas assessment is ready.",
+    "is_read": 0,
+    "created_at": "2026-10-29 03:05:53.774406"
+  },
+  {
+    "_id": "6ae2dc90f789640faf43753c",
+    "id": 9,
+    "conversation_id": 9,
+    "sender_id": 2,
+    "content": "Hello Student, your Atlas assessment is ready.",
+    "is_read": 0,
+    "created_at": "2026-10-29 03:08:28.488728"
+  },
+  {
+    "_id": "6ae2dc90f789640faf43753d",
+    "id": 10,
+    "conversation_id": 10,
+    "sender_id": 2,
+    "content": "Hello Student, your Atlas assessment is ready.",
+    "is_read": 0,
+    "created_at": "2026-10-29 05:40:41.242549"
+  },
+  {
+    "_id": "6ae2dd0bb9122d3681842ea5",
+    "id": 11,
+    "content": "Hello Student, your Atlas assessment is ready.",
+    "conversation_id": 11,
+    "created_at": "2026-10-29T05:43:39.670476",
+    "is_read": false,
+    "sender_id": 2
+  },
+  {
+    "_id": "6ae2e395b9122d3681843f30",
+    "id": 12,
+    "content": "Hello Student, your Atlas assessment is ready.",
+    "conversation_id": 12,
+    "created_at": "2026-10-29T06:11:33.527911",
+    "is_read": false,
+    "sender_id": 2
+  },
+  {
+    "_id": "6ae31419b9122d368184fb75",
+    "id": 13,
+    "content": "Hello Student, your Atlas assessment is ready.",
+    "conversation_id": 13,
+    "created_at": "2026-10-29T09:38:34.588276",
+    "sender_id": 2,
+    "updated_at": "2026-10-29T09:38:34.588276"
+  },
+  {
+    "_id": "6ae330b9b9122d368185679d",
+    "id": 14,
+    "content": "Hello Student, your Atlas assessment is ready.",
+    "conversation_id": 14,
+    "created_at": "2026-10-29T11:40:42.484139",
+    "is_read": false,
+    "sender_id": 2,
+    "updated_at": "2026-10-29T11:40:42.484139"
+  },
+  {
+    "_id": "6ae33652b9122d36818574f0",
+    "id": 15,
+    "content": "Hello Student, your Atlas assessment is ready.",
+    "conversation_id": 15,
+    "created_at": "2026-10-29T12:04:35.190654",
+    "is_read": false,
+    "sender_id": 2,
+    "updated_at": "2026-10-29T12:04:35.190654"
+  },
+  {
+    "_id": "6ae407cfb9122d368187cb90",
+    "id": 16,
+    "content": "Hello Professor Jaya, thank you for the DES assessment! Could we review the Feistel round function in our next session?",
+    "conversation_id": 16,
+    "created_at": "2026-10-30T02:58:24.624720",
+    "is_read": true,
+    "sender_id": 8,
+    "updated_at": "2026-10-30T02:58:25.062704"
+  },
+  {
+    "_id": "6ae407d0b9122d368187cb92",
+    "id": 17,
+    "content": "Great job scoring 100% on the DES assessment, Padmavathi! Yes, we will explore the Feistel round structure and expansion permutation next.",
+    "conversation_id": 16,
+    "created_at": "2026-10-30T02:58:25.516900",
+    "is_read": true,
+    "sender_id": 26,
+    "updated_at": "2026-10-30T02:58:26.980898"
+  },
+  {
+    "_id": "6ae40805b9122d368187cbbb",
+    "id": 18,
+    "content": "Hello Professor Jaya, thank you for the DES assessment! Could we review the Feistel round function in our next session?",
+    "conversation_id": 16,
+    "created_at": "2026-10-30T02:59:19.069327",
+    "is_read": true,
+    "sender_id": 8,
+    "updated_at": "2026-10-30T02:59:19.510780"
+  },
+  {
+    "_id": "6ae40806b9122d368187cbbd",
+    "id": 19,
+    "content": "Great job scoring 100% on the DES assessment, Padmavathi! Yes, we will explore the Feistel round structure and expansion permutation next.",
+    "conversation_id": 16,
+    "created_at": "2026-10-30T02:59:20.071232",
+    "is_read": true,
+    "sender_id": 26,
+    "updated_at": "2026-10-30T02:59:22.117018"
+  },
+  {
+    "_id": "6ae4087db9122d368187cc17",
+    "id": 20,
+    "content": "Hello Student, your Atlas assessment is ready.",
+    "conversation_id": 17,
+    "created_at": "2026-10-30T03:01:19.354912",
+    "is_read": false,
+    "sender_id": 2,
+    "updated_at": "2026-10-30T03:01:19.354912"
+  },
+  {
+    "_id": "6ae408f2b9122d368187ccc9",
+    "id": 21,
+    "content": "Hello Student, your Atlas assessment is ready.",
+    "conversation_id": 18,
+    "created_at": "2026-10-30T03:03:15.951827",
+    "is_read": false,
+    "sender_id": 2,
+    "updated_at": "2026-10-30T03:03:15.951827"
+  },
+  {
+    "_id": "6ae409a5b9122d368187cdc5",
+    "id": 22,
+    "content": "Hello Student, your Atlas assessment is ready.",
+    "conversation_id": 19,
+    "created_at": "2026-10-30T03:06:14.635577",
+    "is_read": false,
+    "sender_id": 2,
+    "updated_at": "2026-10-30T03:06:14.635577"
+  },
+  {
+    "_id": "6ae41166b9122d368187dab9",
+    "id": 23,
+    "content": "Hello Student, your Atlas assessment is ready.",
+    "conversation_id": 20,
+    "created_at": "2026-10-30T03:39:19.894897",
+    "is_read": false,
+    "sender_id": 2,
+    "updated_at": "2026-10-30T03:39:19.894897"
+  }
+]

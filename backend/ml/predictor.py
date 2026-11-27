@@ -154,7 +154,9 @@ class MLPredictor:
                 elif feat == 'repeated_errors_count':
                     cleaned[feat] = 0
                 elif feat == 'learning_pace_gap':
-                    cleaned[feat] = 0.0
+                    quiz = cleaned.get('quiz_score', 70.0)
+                    assign = cleaned.get('assignment_score', 70.0)
+                    cleaned[feat] = round((quiz * 0.5 + assign * 0.5) - 70.0, 1)
 
         return cleaned
 

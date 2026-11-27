@@ -80,4 +80,14 @@ def test_model_history_and_activation(client, tokens, app):
     res_unauth = client.put(f'/api/models/{m2_id}/activate', headers={'Authorization': f"Bearer {tokens['student1']}"})
     assert res_unauth.status_code == 403
 
+def test_nonexistent_model_activation_404(client, tokens):
+    res = client.put('/api/models/999999/activate', headers={'Authorization': f"Bearer {tokens['admin']}"})
+    assert res.status_code == 404
+    assert 'Model version not found' in res.get_json()['error']
+
+def test_student_forbidden_from_model_history(client, tokens):
+    res = client.get('/api/models/history', headers={'Authorization': f"Bearer {tokens['student1']}"})
+    assert res.status_code == 403
+
+
 

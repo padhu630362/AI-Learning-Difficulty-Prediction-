@@ -1,6 +1,6 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
 
 @layer base {
   html {
@@ -8,53 +8,304 @@
   }
 
   body {
-    @apply bg-ivory-50 text-forest-900 selection:bg-gold-200 selection:text-forest-950 transition-colors duration-300;
+    background-color: #fdfcf9;
+    color: #0a1c14;
     font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    transition-property: color, background-color, border-color;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 250ms;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
   }
 
-  /* Night Theme body */
+  body::selection {
+    background-color: #f3e7bd;
+    color: #173628;
+  }
+
+  /* Night / Dark Theme body */
   html.dark body {
-    @apply bg-forest-980 text-forest-100 selection:bg-gold-900 selection:text-gold-200;
+    background-color: #06150f;
+    color: #e2e8f0;
+  }
+
+  html.dark body::selection {
+    background-color: #24583f;
+    color: #f9f4df;
+  }
+
+  /* Prevent duplicate browser-rendered password reveal / clear buttons */
+  input::-ms-reveal,
+  input::-ms-clear {
+    display: none;
   }
 }
 
-/* Elegant scrollbar styling */
+/* Reduced motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Subtle transition for theme switching */
+html.theme-transitioning *,
+html.theme-transitioning *::before,
+html.theme-transitioning *::after {
+  transition: background-color 280ms cubic-bezier(0.4, 0, 0.2, 1),
+              border-color 280ms cubic-bezier(0.4, 0, 0.2, 1),
+              color 200ms cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+/* Keyframe Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes dropdownFadeZoom {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes modalBackdropFade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes modalContentZoom {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes shimmerSkeleton {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+@keyframes pulseSubtle {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.02);
+  }
+}
+
+@keyframes checkmarkPop {
+  0% {
+    transform: scale(0.7);
+    opacity: 0;
+  }
+  70% {
+    transform: scale(1.15);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Elegant responsive scrollbar styling with Forest & Gold accents */
 ::-webkit-scrollbar {
-  width: 8px;
-  height: 8px;
+  width: 7px;
+  height: 7px;
 }
 ::-webkit-scrollbar-track {
   background: transparent;
 }
 ::-webkit-scrollbar-thumb {
   background: rgba(44, 111, 78, 0.25);
-  border-radius: 4px;
+  border-radius: 9999px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(207, 162, 55, 0.5);
+  background: rgba(207, 162, 55, 0.55);
 }
 html.dark ::-webkit-scrollbar-thumb {
-  background: rgba(44, 111, 78, 0.5);
+  background: rgba(44, 111, 78, 0.45);
 }
 html.dark ::-webkit-scrollbar-thumb:hover {
   background: rgba(207, 162, 55, 0.7);
 }
 
-/* Premium utility classes */
+/* Green Forest + Gold Utilities */
 @layer utilities {
+  .saas-card {
+    background-color: #ffffff;
+    border: 1px solid rgba(185, 222, 198, 0.45);
+    border-radius: 1rem;
+    box-shadow: 0 4px 20px -2px rgba(23, 54, 40, 0.05), 0 2px 6px -1px rgba(23, 54, 40, 0.03);
+    transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  html.dark .saas-card {
+    background-color: #0a1c14;
+    border-color: rgba(36, 88, 63, 0.6);
+    box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.4);
+  }
+  .saas-card-hover:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px -5px rgba(23, 54, 40, 0.08), 0 8px 10px -6px rgba(23, 54, 40, 0.04);
+  }
+
   .bg-morning-gradient {
     background: radial-gradient(circle at 10% 20%, rgba(207, 162, 55, 0.08) 0%, rgba(253, 252, 249, 0.95) 90%);
   }
   .bg-night-gradient {
     background: radial-gradient(circle at 10% 20%, rgba(23, 54, 40, 0.8) 0%, rgba(6, 21, 15, 0.98) 90%);
   }
+
   .border-gold-subtle {
     border-color: rgba(207, 162, 55, 0.3);
   }
+
   .gold-shimmer {
     background: linear-gradient(135deg, #cfa237 0%, #ecd68b 50%, #b7862b 100%);
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
   }
+
+  .page-fade-enter {
+    animation: fadeIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  /* GPU-Accelerated Animation Classes */
+  .animate-fade-in {
+    animation: fadeIn 0.22s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  .animate-fade-in-up {
+    animation: fadeInUp 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  .animate-scale-in {
+    animation: scaleIn 0.22s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    transform-origin: center;
+  }
+
+  .animate-dropdown {
+    animation: dropdownFadeZoom 0.18s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    transform-origin: top right;
+  }
+
+  .animate-modal-backdrop {
+    animation: modalBackdropFade 0.2s ease-out forwards;
+  }
+
+  .animate-modal-content {
+    animation: modalContentZoom 0.24s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    transform-origin: center;
+  }
+
+  .animate-pop {
+    animation: checkmarkPop 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  .animate-pulse-subtle {
+    animation: pulseSubtle 2.5s infinite ease-in-out;
+  }
+
+  /* Interactive tactile feedback */
+  .btn-press {
+    transition: transform 0.15s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.15s ease;
+  }
+  .btn-press:active {
+    transform: scale(0.97);
+  }
+
+  .card-lift {
+    transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .card-lift:hover {
+    transform: translateY(-2px);
+  }
+
+  .nav-interactive {
+    transition: background-color 0.18s ease, color 0.18s ease, transform 0.12s ease;
+  }
+  .nav-interactive:active {
+    transform: scale(0.98);
+  }
+
+  /* Shimmer skeleton with Green Forest + Gold hues */
+  .skeleton-shimmer {
+    background: linear-gradient(
+      90deg,
+      rgba(23, 54, 40, 0.05) 0%,
+      rgba(207, 162, 55, 0.1) 50%,
+      rgba(23, 54, 40, 0.05) 100%
+    );
+    background-size: 200% 100%;
+    animation: shimmerSkeleton 1.8s infinite linear;
+  }
+  html.dark .skeleton-shimmer {
+    background: linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.04) 0%,
+      rgba(207, 162, 55, 0.12) 50%,
+      rgba(255, 255, 255, 0.04) 100%
+    );
+    background-size: 200% 100%;
+    animation: shimmerSkeleton 1.8s infinite linear;
+  }
+}
+
+/* Responsive Table Wrapper Utility */
+.responsive-table-container {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border-radius: 0.75rem;
 }

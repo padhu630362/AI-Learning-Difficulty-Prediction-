@@ -1,0 +1,257 @@
+[
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf437504"
+    },
+    "id": 1,
+    "student_id": 6,
+    "subject_id": 1,
+    "topic_id": 1,
+    "prediction_id": 1,
+    "reason": "Predicted High learning difficulty (severity index: 94.6%) based on recent assessment history and error patterns.",
+    "suggested_action": "Revise foundational concepts in Arrays & Dynamic Lists. Review lecture slides and step-by-step problem walkthroughs.",
+    "priority": "high",
+    "resource_url": "https://en.wikipedia.org/wiki/Dynamic_array",
+    "is_completed": 0,
+    "completed_at": null,
+    "created_at": "2026-10-26 09:07:07.550788"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf437505"
+    },
+    "id": 2,
+    "student_id": 6,
+    "subject_id": 1,
+    "topic_id": 1,
+    "prediction_id": 1,
+    "reason": "Frequent misconceptions detected in formative assessments.",
+    "suggested_action": "Book a 1-on-1 tutoring or office-hours check-in with your instructor for Arrays & Dynamic Lists.",
+    "priority": "high",
+    "resource_url": "https://en.wikipedia.org/wiki/Dynamic_array",
+    "is_completed": 0,
+    "completed_at": null,
+    "created_at": "2026-10-26 09:07:07.550788"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf437506"
+    },
+    "id": 3,
+    "student_id": 6,
+    "subject_id": 1,
+    "topic_id": 2,
+    "prediction_id": 2,
+    "reason": "Predicted High learning difficulty (severity index: 99.7%) based on recent assessment history and error patterns.",
+    "suggested_action": "Revise foundational concepts in Linked Lists & Pointer Manipulation. Review lecture slides and step-by-step problem walkthroughs.",
+    "priority": "high",
+    "resource_url": "https://en.wikipedia.org/wiki/Linked_list",
+    "is_completed": 0,
+    "completed_at": null,
+    "created_at": "2026-10-26 09:07:07.627137"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf437507"
+    },
+    "id": 4,
+    "student_id": 6,
+    "subject_id": 1,
+    "topic_id": 2,
+    "prediction_id": 2,
+    "reason": "Frequent misconceptions detected in formative assessments.",
+    "suggested_action": "Book a 1-on-1 tutoring or office-hours check-in with your instructor for Linked Lists & Pointer Manipulation.",
+    "priority": "high",
+    "resource_url": "https://en.wikipedia.org/wiki/Linked_list",
+    "is_completed": 0,
+    "completed_at": null,
+    "created_at": "2026-10-26 09:07:07.627137"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf437508"
+    },
+    "id": 5,
+    "student_id": 6,
+    "subject_id": 1,
+    "topic_id": 3,
+    "prediction_id": 12,
+    "reason": "Predicted High learning difficulty (severity index: 100.0%) based on recent assessment history and error patterns.",
+    "suggested_action": "Revise foundational concepts in Binary Search Trees & Balancing. Review lecture slides and step-by-step problem walkthroughs.",
+    "priority": "high",
+    "resource_url": "https://en.wikipedia.org/wiki/Binary_search_tree",
+    "is_completed": 0,
+    "completed_at": null,
+    "created_at": "2026-10-26 09:07:07.690148"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf437509"
+    },
+    "id": 6,
+    "student_id": 6,
+    "subject_id": 1,
+    "topic_id": 3,
+    "prediction_id": 12,
+    "reason": "Frequent misconceptions detected in formative assessments.",
+    "suggested_action": "Book a 1-on-1 tutoring or office-hours check-in with your instructor for Binary Search Trees & Balancing.",
+    "priority": "high",
+    "resource_url": "https://en.wikipedia.org/wiki/Binary_search_tree",
+    "is_completed": 0,
+    "completed_at": null,
+    "created_at": "2026-10-26 09:07:07.690148"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf43750a"
+    },
+    "id": 7,
+    "student_id": 6,
+    "subject_id": 1,
+    "topic_id": 4,
+    "prediction_id": 4,
+    "reason": "Predicted High learning difficulty (severity index: 99.9%) based on recent assessment history and error patterns.",
+    "suggested_action": "Revise foundational concepts in Graph Algorithms & Shortest Path. Review lecture slides and step-by-step problem walkthroughs.",
+    "priority": "high",
+    "resource_url": "https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm",
+    "is_completed": 0,
+    "completed_at": null,
+    "created_at": "2026-10-26 09:07:07.745595"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf43750b"
+    },
+    "id": 8,
+    "student_id": 6,
+    "subject_id": 1,
+    "topic_id": 4,
+    "prediction_id": 4,
+    "reason": "Frequent misconceptions detected in formative assessments.",
+    "suggested_action": "Book a 1-on-1 tutoring or office-hours check-in with your instructor for Graph Algorithms & Shortest Path.",
+    "priority": "high",
+    "resource_url": "https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm",
+    "is_completed": 0,
+    "completed_at": null,
+    "created_at": "2026-10-26 09:07:07.745595"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf43750c"
+    },
+    "id": 9,
+    "student_id": 4,
+    "subject_id": 1,
+    "topic_id": 1,
+    "prediction_id": 5,
+    "reason": "Strong comprehension demonstrated across recent assessments.",
+    "suggested_action": "Reinforce mastery in Arrays & Dynamic Lists by attempting advanced challenge problems or assisting peers in discussion groups.",
+    "priority": "low",
+    "resource_url": "https://en.wikipedia.org/wiki/Dynamic_array",
+    "is_completed": 1,
+    "completed_at": "2026-10-28 09:15:59.776085",
+    "created_at": "2026-10-26 09:07:07.788819"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf43750d"
+    },
+    "id": 10,
+    "student_id": 4,
+    "subject_id": 1,
+    "topic_id": 2,
+    "prediction_id": 6,
+    "reason": "Strong comprehension demonstrated across recent assessments.",
+    "suggested_action": "Reinforce mastery in Linked Lists & Pointer Manipulation by attempting advanced challenge problems or assisting peers in discussion groups.",
+    "priority": "low",
+    "resource_url": "https://en.wikipedia.org/wiki/Linked_list",
+    "is_completed": 1,
+    "completed_at": "2026-10-28 09:15:58.713555",
+    "created_at": "2026-10-26 09:07:07.828332"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf43750e"
+    },
+    "id": 11,
+    "student_id": 4,
+    "subject_id": 1,
+    "topic_id": 3,
+    "prediction_id": 7,
+    "reason": "Strong comprehension demonstrated across recent assessments.",
+    "suggested_action": "Reinforce mastery in Binary Search Trees & Balancing by attempting advanced challenge problems or assisting peers in discussion groups.",
+    "priority": "low",
+    "resource_url": "https://en.wikipedia.org/wiki/Binary_search_tree",
+    "is_completed": 1,
+    "completed_at": "2026-10-28 09:15:57.054342",
+    "created_at": "2026-10-26 09:07:07.864539"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf43750f"
+    },
+    "id": 12,
+    "student_id": 4,
+    "subject_id": 1,
+    "topic_id": 4,
+    "prediction_id": 8,
+    "reason": "Strong comprehension demonstrated across recent assessments.",
+    "suggested_action": "Reinforce mastery in Graph Algorithms & Shortest Path by attempting advanced challenge problems or assisting peers in discussion groups.",
+    "priority": "low",
+    "resource_url": "https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm",
+    "is_completed": 1,
+    "completed_at": "2026-10-28 09:15:55.712265",
+    "created_at": "2026-10-26 09:07:07.900489"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf437510"
+    },
+    "id": 13,
+    "student_id": 5,
+    "subject_id": 1,
+    "topic_id": 1,
+    "prediction_id": 9,
+    "reason": "Strong comprehension demonstrated across recent assessments.",
+    "suggested_action": "Reinforce mastery in Arrays & Dynamic Lists by attempting advanced challenge problems or assisting peers in discussion groups.",
+    "priority": "low",
+    "resource_url": "https://en.wikipedia.org/wiki/Dynamic_array",
+    "is_completed": 0,
+    "completed_at": null,
+    "created_at": "2026-10-26 09:07:07.940272"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf437511"
+    },
+    "id": 14,
+    "student_id": 5,
+    "subject_id": 1,
+    "topic_id": 2,
+    "prediction_id": 10,
+    "reason": "Strong comprehension demonstrated across recent assessments.",
+    "suggested_action": "Reinforce mastery in Linked Lists & Pointer Manipulation by attempting advanced challenge problems or assisting peers in discussion groups.",
+    "priority": "low",
+    "resource_url": "https://en.wikipedia.org/wiki/Linked_list",
+    "is_completed": 0,
+    "completed_at": null,
+    "created_at": "2026-10-26 09:07:07.975804"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf437512"
+    },
+    "id": 15,
+    "student_id": 4,
+    "subject_id": 1,
+    "topic_id": 1,
+    "prediction_id": 23,
+    "reason": "Strong comprehension demonstrated across recent assessments.",
+    "suggested_action": "Reinforce mastery in Arrays & Dynamic Lists by attempting advanced challenge problems or assisting peers in discussion groups.",
+    "priority": "low",
+    "resource_url": "https://en.wikipedia.org/wiki/Dynamic_array",
+    "is_completed": false,
+    "completed_at": null,
+    "created_at": "2026-10-29T03:01:52.662995"
+  }
+]

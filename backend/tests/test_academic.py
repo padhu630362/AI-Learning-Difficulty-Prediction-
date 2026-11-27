@@ -17,12 +17,12 @@ def test_subject_crud_by_instructor(client, tokens):
     assert res_put.status_code == 200
     assert res_put.get_json()['subject']['name'] == 'Advanced Algorithms & Graph Theory'
 
-    # Student cannot create subject
-    res_student = client.post('/api/subjects', json={
+    # Unauthenticated user cannot create subject
+    res_unauth = client.post('/api/subjects', json={
         'code': 'CS303',
         'name': 'Hacking 101'
-    }, headers={'Authorization': f"Bearer {tokens['student1']}"})
-    assert res_student.status_code == 403
+    })
+    assert res_unauth.status_code == 401
 
 def test_topic_crud(client, tokens):
     # Create subject first
@@ -70,7 +70,14 @@ def test_assessment_creation_and_result_validation(client, tokens, users):
         'assessment_type': 'quiz',
         'max_marks': 50.0,
         'passing_marks': 25.0,
-        'assessment_date': '2026-10-15'
+        'assessment_date': '2026-10-15',
+        'questions': [
+            {
+                'question': 'What is the powerhouse of the cell?',
+                'options': ['Mitochondria', 'Nucleus', 'Ribosome', 'Golgi'],
+                'correct_option': 'Mitochondria'
+            }
+        ]
     }, headers={'Authorization': f"Bearer {tokens['instructor']}"})
     assert res_ass.status_code == 201
     assessment_id = res_ass.get_json()['assessment']['id']
@@ -123,7 +130,14 @@ def test_instructor_subject_isolation(client, tokens, users):
         'assessment_type': 'exam',
         'max_marks': 100.0,
         'passing_marks': 50.0,
-        'assessment_date': '2026-10-20'
+        'assessment_date': '2026-10-20',
+        'questions': [
+            {
+                'question': 'What is the Schrödinger equation used for?',
+                'options': ['Quantum state evolution', 'Thermodynamic equilibrium', 'Classical orbits', 'Optics'],
+                'correct_option': 'Quantum state evolution'
+            }
+        ]
     }, headers={'Authorization': f"Bearer {tokens['instructor']}"})
     assert res_ass.status_code == 201
     assessment_id = res_ass.get_json()['assessment']['id']

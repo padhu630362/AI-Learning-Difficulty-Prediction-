@@ -4,6 +4,14 @@ __pycache__/
 *$py.class
 venv/
 .env
+.env.*
+.env.local
+*.env
+*.env.*
+backend/.env*
+frontend/.env
+frontend/.env.local
+frontend/.env.*
 *.db
 .pytest_cache/
 

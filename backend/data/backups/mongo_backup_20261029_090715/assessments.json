@@ -1,0 +1,98 @@
+[
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374c9"
+    },
+    "id": 1,
+    "subject_id": 1,
+    "topic_id": 1,
+    "title": "Quiz 1: Dynamic Arrays & Big-O",
+    "assessment_type": "quiz",
+    "max_marks": 20.0,
+    "passing_marks": 10.0,
+    "weightage": 0.1,
+    "assessment_date": "2026-09-21",
+    "created_by": 2,
+    "created_at": "2026-10-26 09:07:01.613933"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374ca"
+    },
+    "id": 2,
+    "subject_id": 1,
+    "topic_id": 2,
+    "title": "Assignment 1: Linked List Implementation",
+    "assessment_type": "assignment",
+    "max_marks": 100.0,
+    "passing_marks": 50.0,
+    "weightage": 0.2,
+    "assessment_date": "2026-10-01",
+    "created_by": 2,
+    "created_at": "2026-10-26 09:07:01.613933"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374cb"
+    },
+    "id": 3,
+    "subject_id": 1,
+    "topic_id": 3,
+    "title": "Quiz 2: BST Insertion & Traversals",
+    "assessment_type": "quiz",
+    "max_marks": 25.0,
+    "passing_marks": 12.5,
+    "weightage": 0.1,
+    "assessment_date": "2026-10-11",
+    "created_by": 2,
+    "created_at": "2026-10-26 09:07:01.613933"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374cc"
+    },
+    "id": 4,
+    "subject_id": 1,
+    "topic_id": 4,
+    "title": "Midterm Exam: Data Structures & Graphs",
+    "assessment_type": "exam",
+    "max_marks": 100.0,
+    "passing_marks": 45.0,
+    "weightage": 0.35,
+    "assessment_date": "2026-10-21",
+    "created_by": 2,
+    "created_at": "2026-10-26 09:07:01.613933"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374cd"
+    },
+    "id": 5,
+    "subject_id": 2,
+    "topic_id": 5,
+    "title": "Quiz 1: Row Reduction Practice",
+    "assessment_type": "quiz",
+    "max_marks": 30.0,
+    "passing_marks": 15.0,
+    "weightage": 0.15,
+    "assessment_date": "2026-10-06",
+    "created_by": 3,
+    "created_at": "2026-10-26 09:07:01.613933"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374ce"
+    },
+    "id": 6,
+    "subject_id": 2,
+    "topic_id": 6,
+    "title": "Assignment: Subspaces and Basis",
+    "assessment_type": "assignment",
+    "max_marks": 50.0,
+    "passing_marks": 25.0,
+    "weightage": 0.25,
+    "assessment_date": "2026-10-18",
+    "created_by": 3,
+    "created_at": "2026-10-26 09:07:01.613933"
+  }
+]

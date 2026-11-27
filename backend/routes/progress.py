@@ -83,6 +83,16 @@ def build_student_progress_summary(student_id, allowed_subject_ids=None):
     total_recs = len(recs)
     completed_recs = sum(1 for rec in recs if rec.is_completed)
 
+    # AI Practice Quiz Attempts (formative self-assessments)
+    from backend.models.academic import PracticeQuizAttempt
+    pq_query = PracticeQuizAttempt.query.filter_by(student_id=student_id)
+    if allowed_subject_ids is not None:
+        pq_query = pq_query.filter(PracticeQuizAttempt.subject_id.in_(allowed_subject_ids))
+    practice_attempts = pq_query.order_by(PracticeQuizAttempt.created_at.desc()).all()
+    practice_taken = len(practice_attempts)
+    practice_passed = sum(1 for p in practice_attempts if p.is_pass)
+    practice_avg = round(sum(p.percentage for p in practice_attempts) / practice_taken, 1) if practice_taken > 0 else 0.0
+
     return {
         'timeline': timeline,
         'subject_summary': subject_summary,
@@ -92,6 +102,13 @@ def build_student_progress_summary(student_id, allowed_subject_ids=None):
             'total': total_recs,
             'completed': completed_recs,
             'completion_rate': round(completed_recs / total_recs * 100, 1) if total_recs > 0 else 0.0
+        },
+        'practice_quiz_progress': {
+            'total_taken': practice_taken,
+            'total_passed': practice_passed,
+            'pass_rate': round(practice_passed / practice_taken * 100, 1) if practice_taken > 0 else 0.0,
+            'average_score': practice_avg,
+            'recent_attempts': [p.to_dict() for p in practice_attempts[:5]]
         }
     }
 
@@ -109,7 +126,9 @@ def get_student_progress(student_id):
 
     allowed_subjects = None
     if request.current_user.role == 'instructor':
-        allowed_subjects = [s.id for s in Subject.query.filter_by(instructor_id=request.current_user.id).all()]
+        from backend.models.academic import is_instructor_authorized_for_student
+        if not is_instructor_authorized_for_student(request.current_user.id, student_id):
+            allowed_subjects = [s.id for s in Subject.query.filter_by(instructor_id=request.current_user.id).all()]
 
     data = build_student_progress_summary(student_id, allowed_subject_ids=allowed_subjects)
     return jsonify({'progress': data}), 200

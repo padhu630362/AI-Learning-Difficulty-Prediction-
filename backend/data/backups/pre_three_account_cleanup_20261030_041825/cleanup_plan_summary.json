@@ -1,0 +1,303 @@
+{
+  "timestamp": "20261030_041825",
+  "protected_accounts": [
+    {
+      "id": 8,
+      "name": "Padmavathi 2005",
+      "role": "student",
+      "email": "s.v.padmavathi2005@gmail.com"
+    },
+    {
+      "id": 26,
+      "name": "Jaya",
+      "role": "instructor",
+      "email": "s.v.jayabharathi1979@gmail.com"
+    },
+    {
+      "id": 35,
+      "name": "Sai Nikhil Kotha",
+      "role": "admin",
+      "email": "sainikhil.kotha44@gmail.com"
+    }
+  ],
+  "accounts_to_delete_count": 43,
+  "accounts_to_delete": [
+    {
+      "id": 1,
+      "username": "admin",
+      "email": "admin@university.edu",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "username": "dr_smith",
+      "email": "sarah.smith@university.edu",
+      "role": "instructor"
+    },
+    {
+      "id": 3,
+      "username": "prof_davis",
+      "email": "alan.davis@university.edu",
+      "role": "instructor"
+    },
+    {
+      "id": 4,
+      "username": "student_alex",
+      "email": "alex.miller@student.edu",
+      "role": "student"
+    },
+    {
+      "id": 5,
+      "username": "student_maya",
+      "email": "maya.patel@student.edu",
+      "role": "student"
+    },
+    {
+      "id": 6,
+      "username": "student_liam",
+      "email": "liam.chen@student.edu",
+      "role": "student"
+    },
+    {
+      "id": 7,
+      "username": "student_zoe",
+      "email": "zoe.taylor@student.edu",
+      "role": "student"
+    },
+    {
+      "id": 9,
+      "username": "atlas_student_test",
+      "email": "atlas.student.test@student.edu",
+      "role": "student"
+    },
+    {
+      "id": 10,
+      "username": "verify_student_1793252178",
+      "email": "student_1793252178@university.edu",
+      "role": "student"
+    },
+    {
+      "id": 11,
+      "username": "verify_inst_1793252179",
+      "email": "inst_1793252179@university.edu",
+      "role": "instructor"
+    },
+    {
+      "id": 12,
+      "username": "attacker_admin",
+      "email": "attacker_admin@gmail.com",
+      "role": "student"
+    },
+    {
+      "id": 13,
+      "username": "otp_user_1793252180",
+      "email": "otp_1793252180@student.edu",
+      "role": "student"
+    },
+    {
+      "id": 14,
+      "username": "verify_student_1793252317",
+      "email": "student_1793252317@university.edu",
+      "role": "student"
+    },
+    {
+      "id": 15,
+      "username": "verify_inst_1793252319",
+      "email": "inst_1793252319@university.edu",
+      "role": "instructor"
+    },
+    {
+      "id": 16,
+      "username": "otp_user_1793252320",
+      "email": "otp_1793252320@student.edu",
+      "role": "student"
+    },
+    {
+      "id": 17,
+      "username": "route_student_1793252321",
+      "email": "route_student_1793252321@student.edu",
+      "role": "student"
+    },
+    {
+      "id": 18,
+      "username": "verify_student_1793252424",
+      "email": "student_1793252424@university.edu",
+      "role": "student"
+    },
+    {
+      "id": 19,
+      "username": "verify_inst_1793252424",
+      "email": "inst_1793252424@university.edu",
+      "role": "instructor"
+    },
+    {
+      "id": 20,
+      "username": "otp_user_1793252425",
+      "email": "otp_1793252425@student.edu",
+      "role": "student"
+    },
+    {
+      "id": 21,
+      "username": "route_student_1793252426",
+      "email": "route_student_1793252426@student.edu",
+      "role": "student"
+    },
+    {
+      "id": 22,
+      "username": "verify_student_1793252600",
+      "email": "student_1793252600@university.edu",
+      "role": "student"
+    },
+    {
+      "id": 23,
+      "username": "verify_inst_1793252600",
+      "email": "inst_1793252600@university.edu",
+      "role": "instructor"
+    },
+    {
+      "id": 24,
+      "username": "otp_user_1793252601",
+      "email": "otp_1793252601@student.edu",
+      "role": "student"
+    },
+    {
+      "id": 25,
+      "username": "route_student_1793252602",
+      "email": "route_student_1793252602@student.edu",
+      "role": "student"
+    },
+    {
+      "id": 27,
+      "username": "verify_student_1793254274",
+      "email": "student_1793254274@university.edu",
+      "role": "student"
+    },
+    {
+      "id": 28,
+      "username": "verify_inst_1793254275",
+      "email": "inst_1793254275@university.edu",
+      "role": "instructor"
+    },
+    {
+      "id": 29,
+      "username": "otp_user_1793254277",
+      "email": "otp_1793254277@student.edu",
+      "role": "student"
+    },
+    {
+      "id": 30,
+      "username": "route_student_1793254279",
+      "email": "route_student_1793254279@student.edu",
+      "role": "student"
+    },
+    {
+      "id": 31,
+      "username": "verify_student_1793258428",
+      "email": "student_1793258428@university.edu",
+      "role": "student"
+    },
+    {
+      "id": 32,
+      "username": "verify_inst_1793258428",
+      "email": "inst_1793258428@university.edu",
+      "role": "instructor"
+    },
+    {
+      "id": 33,
+      "username": "otp_user_1793258429",
+      "email": "otp_1793258429@student.edu",
+      "role": "student"
+    },
+    {
+      "id": 34,
+      "username": "route_student_1793258430",
+      "email": "route_student_1793258430@student.edu",
+      "role": "student"
+    },
+    {
+      "id": 78,
+      "username": "verify_student_1793266508",
+      "email": "student_1793266508@university.edu",
+      "role": "student"
+    },
+    {
+      "id": 79,
+      "username": "verify_inst_1793266508",
+      "email": "inst_1793266508@university.edu",
+      "role": "instructor"
+    },
+    {
+      "id": 80,
+      "username": "otp_user_1793266509",
+      "email": "otp_1793266509@student.edu",
+      "role": "student"
+    },
+    {
+      "id": 81,
+      "username": "route_student_1793266512",
+      "email": "route_student_1793266512@student.edu",
+      "role": "student"
+    },
+    {
+      "id": 82,
+      "username": "verify_student_1793275406",
+      "email": "student_1793275406@university.edu",
+      "role": "student"
+    },
+    {
+      "id": 83,
+      "username": "verify_inst_1793275406",
+      "email": "inst_1793275406@university.edu",
+      "role": "instructor"
+    },
+    {
+      "id": 84,
+      "username": "otp_user_1793275407",
+      "email": "otp_1793275407@student.edu",
+      "role": "student"
+    },
+    {
+      "id": 85,
+      "username": "route_student_1793275408",
+      "email": "route_student_1793275408@student.edu",
+      "role": "student"
+    },
+    {
+      "id": 86,
+      "username": "new_google_student",
+      "email": "new_google_student@university.edu",
+      "role": "student"
+    },
+    {
+      "id": 87,
+      "username": "hacker",
+      "email": "hacker@university.edu",
+      "role": "student"
+    },
+    {
+      "id": 88,
+      "username": "student1",
+      "email": "student1@test.com",
+      "role": "student"
+    }
+  ],
+  "dependent_records_to_delete": {
+    "student_instructor_assignments": 1,
+    "subjects": 40,
+    "topics": 35,
+    "topic_materials": 20,
+    "assessments": 11,
+    "student_assessment_results": 21,
+    "practice_quiz_attempts": 2,
+    "practice_quiz_sessions": 2,
+    "prediction_records": 34,
+    "study_recommendations": 21,
+    "conversation_participants": 37,
+    "conversations": 19,
+    "chat_messages": 19,
+    "notifications": 30,
+    "password_reset_otps": 0,
+    "instructor_alerts": 7,
+    "alert_follow_ups": 1
+  }
+}

@@ -1,0 +1,376 @@
+[
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374fe"
+    },
+    "id": 1,
+    "version_tag": "v1.0.0-production-baseline",
+    "model_name": "LogisticRegression",
+    "algorithm": "LogisticRegression",
+    "accuracy": 0.9383,
+    "precision_macro": 0.9256,
+    "recall_macro": 0.9309,
+    "f1_macro": 0.928,
+    "f1_weighted": 0.9389,
+    "confusion_matrix": {
+      "labels": [
+        "Low",
+        "Moderate",
+        "High"
+      ],
+      "matrix": [
+        [
+          252,
+          11,
+          0
+        ],
+        [
+          6,
+          120,
+          9
+        ],
+        [
+          0,
+          11,
+          191
+        ]
+      ]
+    },
+    "classification_report": {
+      "Low": {
+        "precision": 0.9767441860465116,
+        "recall": 0.9581749049429658,
+        "f1-score": 0.9673704414587332,
+        "support": 263.0
+      },
+      "Moderate": {
+        "precision": 0.8450704225352113,
+        "recall": 0.8888888888888888,
+        "f1-score": 0.8664259927797834,
+        "support": 135.0
+      },
+      "High": {
+        "precision": 0.955,
+        "recall": 0.9455445544554455,
+        "f1-score": 0.9502487562189055,
+        "support": 202.0
+      },
+      "accuracy": 0.9383333333333334,
+      "macro avg": {
+        "precision": 0.9256048695272409,
+        "recall": 0.9308694494291,
+        "f1-score": 0.9280150634858074,
+        "support": 600.0
+      },
+      "weighted avg": {
+        "precision": 0.93979704662081,
+        "recall": 0.9383333333333334,
+        "f1-score": 0.9388936398085609,
+        "support": 600.0
+      }
+    },
+    "feature_importances": {
+      "quiz_score": 2.2611,
+      "exam_score": 1.6239,
+      "assignment_score": 1.4484,
+      "repeated_errors_count": 1.2295,
+      "study_time_weekly": 0.9748,
+      "attempt_count": 0.9322,
+      "previous_topic_score": 0.6161,
+      "learning_pace_gap": 0.2348,
+      "topic_difficulty_level_intermediate": 0.1079,
+      "attendance_rate": 0.0584,
+      "topic_difficulty_level_advanced": 0.0474,
+      "topic_difficulty_level_beginner": 0.0467
+    },
+    "parameters": {
+      "max_iter": 1000,
+      "random_state": 42
+    },
+    "training_sample_count": 2400,
+    "is_active": 1,
+    "trained_by": 1,
+    "created_at": "2026-10-26 09:07:07.450156"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf4374ff"
+    },
+    "id": 2,
+    "version_tag": "uci_student_perf_v1",
+    "model_name": "UCI Benchmark (RandomForest)",
+    "algorithm": "RandomForest",
+    "accuracy": 0.8756,
+    "precision_macro": 0.8933,
+    "recall_macro": 0.8574,
+    "f1_macro": 0.8722,
+    "f1_weighted": 0.8754,
+    "confusion_matrix": {
+      "labels": [
+        "Low",
+        "Moderate",
+        "High"
+      ],
+      "matrix": [
+        [
+          48,
+          11,
+          0
+        ],
+        [
+          2,
+          97,
+          5
+        ],
+        [
+          0,
+          8,
+          38
+        ]
+      ]
+    },
+    "classification_report": {
+      "Low": {
+        "precision": 0.96,
+        "recall": 0.8135593220338984,
+        "f1-score": 0.8807339449541285,
+        "support": 59.0
+      },
+      "Moderate": {
+        "precision": 0.8362068965517241,
+        "recall": 0.9326923076923077,
+        "f1-score": 0.8818181818181818,
+        "support": 104.0
+      },
+      "High": {
+        "precision": 0.8837209302325582,
+        "recall": 0.8260869565217391,
+        "f1-score": 0.8539325842696629,
+        "support": 46.0
+      },
+      "accuracy": 0.8755980861244019,
+      "macro avg": {
+        "precision": 0.8933092755947607,
+        "recall": 0.8574461954159817,
+        "f1-score": 0.8721615703473243,
+        "support": 209.0
+      },
+      "weighted avg": {
+        "precision": 0.8816109092443873,
+        "recall": 0.8755980861244019,
+        "f1-score": 0.8753746054439664,
+        "support": 209.0
+      }
+    },
+    "feature_importances": {
+      "assignment_score": 0.3235,
+      "exam_score": 0.301,
+      "quiz_score": 0.1235,
+      "previous_topic_score": 0.1063,
+      "learning_pace_gap": 0.0351,
+      "repeated_errors_count": 0.0317,
+      "attendance_rate": 0.0291,
+      "attempt_count": 0.0167,
+      "study_time_weekly": 0.0144,
+      "topic_difficulty_level_intermediate": 0.01,
+      "topic_difficulty_level_advanced": 0.0086,
+      "topic_difficulty_level_beginner": 0.0
+    },
+    "parameters": {
+      "n_estimators": 120,
+      "max_depth": 8,
+      "min_samples_split": 8,
+      "random_state": 42
+    },
+    "training_sample_count": 835,
+    "is_active": 0,
+    "trained_by": null,
+    "created_at": "2026-10-28 09:17:19.554332"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf437500"
+    },
+    "id": 3,
+    "version_tag": "lms_canonical_v1",
+    "model_name": "LMS Canonical (LogisticRegression)",
+    "algorithm": "LogisticRegression",
+    "accuracy": 0.9617,
+    "precision_macro": 0.9593,
+    "recall_macro": 0.9586,
+    "f1_macro": 0.9587,
+    "f1_weighted": 0.9619,
+    "confusion_matrix": {
+      "labels": [
+        "Low",
+        "Moderate",
+        "High"
+      ],
+      "matrix": [
+        [
+          296,
+          9,
+          0
+        ],
+        [
+          6,
+          159,
+          2
+        ],
+        [
+          0,
+          6,
+          122
+        ]
+      ]
+    },
+    "classification_report": {
+      "Low": {
+        "precision": 0.9801324503311258,
+        "recall": 0.9704918032786886,
+        "f1-score": 0.9752883031301482,
+        "support": 305.0
+      },
+      "Moderate": {
+        "precision": 0.9137931034482759,
+        "recall": 0.9520958083832335,
+        "f1-score": 0.9325513196480938,
+        "support": 167.0
+      },
+      "High": {
+        "precision": 0.9838709677419355,
+        "recall": 0.953125,
+        "f1-score": 0.9682539682539683,
+        "support": 128.0
+      },
+      "accuracy": 0.9616666666666667,
+      "macro avg": {
+        "precision": 0.9592655071737791,
+        "recall": 0.958570870553974,
+        "f1-score": 0.9586978636774034,
+        "support": 600.0
+      },
+      "weighted avg": {
+        "precision": 0.9624655491630388,
+        "recall": 0.9616666666666667,
+        "f1-score": 0.9618925179540581,
+        "support": 600.0
+      }
+    },
+    "feature_importances": {
+      "repeated_errors_count": 2.7358,
+      "quiz_score": 1.6342,
+      "learning_pace_gap": 1.3727,
+      "attempt_count": 1.3643,
+      "assignment_score": 1.2636,
+      "exam_score": 0.9338,
+      "study_time_weekly": 0.6491,
+      "attendance_rate": 0.3701,
+      "topic_difficulty_level_beginner": 0.2174,
+      "topic_difficulty_level_advanced": 0.1927,
+      "topic_difficulty_level_intermediate": 0.1066,
+      "previous_topic_score": 0.0763
+    },
+    "parameters": {
+      "max_iter": 1000,
+      "random_state": 42
+    },
+    "training_sample_count": 2400,
+    "is_active": 0,
+    "trained_by": null,
+    "created_at": "2026-10-28 10:03:09.234390"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc8ff789640faf437501"
+    },
+    "id": 4,
+    "version_tag": "lms_canonical_v2",
+    "model_name": "LMS Canonical (LogisticRegression)",
+    "algorithm": "LogisticRegression",
+    "accuracy": 0.9617,
+    "precision_macro": 0.9593,
+    "recall_macro": 0.9586,
+    "f1_macro": 0.9587,
+    "f1_weighted": 0.9619,
+    "confusion_matrix": {
+      "labels": [
+        "Low",
+        "Moderate",
+        "High"
+      ],
+      "matrix": [
+        [
+          296,
+          9,
+          0
+        ],
+        [
+          6,
+          159,
+          2
+        ],
+        [
+          0,
+          6,
+          122
+        ]
+      ]
+    },
+    "classification_report": {
+      "Low": {
+        "precision": 0.9801324503311258,
+        "recall": 0.9704918032786886,
+        "f1-score": 0.9752883031301482,
+        "support": 305.0
+      },
+      "Moderate": {
+        "precision": 0.9137931034482759,
+        "recall": 0.9520958083832335,
+        "f1-score": 0.9325513196480938,
+        "support": 167.0
+      },
+      "High": {
+        "precision": 0.9838709677419355,
+        "recall": 0.953125,
+        "f1-score": 0.9682539682539683,
+        "support": 128.0
+      },
+      "accuracy": 0.9616666666666667,
+      "macro avg": {
+        "precision": 0.9592655071737791,
+        "recall": 0.958570870553974,
+        "f1-score": 0.9586978636774034,
+        "support": 600.0
+      },
+      "weighted avg": {
+        "precision": 0.9624655491630388,
+        "recall": 0.9616666666666667,
+        "f1-score": 0.9618925179540581,
+        "support": 600.0
+      }
+    },
+    "feature_importances": {
+      "repeated_errors_count": 2.7358,
+      "quiz_score": 1.6342,
+      "learning_pace_gap": 1.3727,
+      "attempt_count": 1.3643,
+      "assignment_score": 1.2636,
+      "exam_score": 0.9338,
+      "study_time_weekly": 0.6491,
+      "attendance_rate": 0.3701,
+      "topic_difficulty_level_beginner": 0.2174,
+      "topic_difficulty_level_advanced": 0.1927,
+      "topic_difficulty_level_intermediate": 0.1066,
+      "previous_topic_score": 0.0763
+    },
+    "parameters": {
+      "max_iter": 1000,
+      "random_state": 42
+    },
+    "training_sample_count": 2400,
+    "is_active": 0,
+    "trained_by": null,
+    "created_at": "2026-10-28 10:37:59.176168"
+  }
+]

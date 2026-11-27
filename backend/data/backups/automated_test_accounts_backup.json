@@ -1,0 +1,798 @@
+{
+  "created_at": "2026-10-30T02:34:21.567550",
+  "total_test_accounts": 33,
+  "accounts": [
+    {
+      "user": {
+        "id": 9,
+        "username": "atlas_student_test",
+        "email": "atlas.student.test@student.edu",
+        "role": "student",
+        "full_name": "Atlas Verification Student",
+        "institution": "University Institute of Technology",
+        "department": "Computer Science & Engineering",
+        "program": "B.Tech / B.S. in Computer Science",
+        "academic_year": "Year 3 (Junior)",
+        "avatar_url": null,
+        "phone": "",
+        "bio": "",
+        "has_google_linked": false,
+        "is_active": true,
+        "created_at": "2026-10-29 02:59:50.945947"
+      },
+      "dependencies": {
+        "assessment_results_count": 0,
+        "assignments_count": 0,
+        "predictions_count": 0
+      }
+    },
+    {
+      "user": {
+        "id": 10,
+        "username": "verify_student_1793252178",
+        "email": "student_1793252178@university.edu",
+        "role": "student",
+        "full_name": "Verified Student Test",
+        "institution": "University Institute of Technology",
+        "department": "Computer Science & Engineering",
+        "program": "B.Tech / B.S. in Computer Science",
+        "academic_year": "Year 3 (Junior)",
+        "avatar_url": null,
+        "phone": "",
+        "bio": "",
+        "has_google_linked": false,
+        "is_active": true,
+        "created_at": "2026-10-29 05:36:19.045862"
+      },
+      "dependencies": {
+        "assessment_results_count": 0,
+        "assignments_count": 0,
+        "predictions_count": 0
+      }
+    },
+    {
+      "user": {
+        "id": 11,
+        "username": "verify_inst_1793252179",
+        "email": "inst_1793252179@university.edu",
+        "role": "instructor",
+        "full_name": "Verified Instructor Test",
+        "institution": "University Institute of Technology",
+        "department": "Computer Science & Engineering",
+        "program": "B.Tech / B.S. in Computer Science",
+        "academic_year": "Year 3 (Junior)",
+        "avatar_url": null,
+        "phone": "",
+        "bio": "",
+        "has_google_linked": false,
+        "is_active": true,
+        "created_at": "2026-10-29 05:36:19.959175"
+      },
+      "dependencies": {
+        "assessment_results_count": 0,
+        "assignments_count": 0,
+        "predictions_count": 0
+      }
+    },
+    {
+      "user": {
+        "id": 12,
+        "username": "attacker_admin",
+        "email": "attacker_admin@gmail.com",
+        "role": "student",
+        "full_name": "Attacker Admin",
+        "institution": "University Institute of Technology",
+        "department": "Computer Science & Engineering",
+        "program": "B.Tech / B.S. in Computer Science",
+        "academic_year": "Year 3 (Junior)",
+        "avatar_url": null,
+        "phone": "",
+        "bio": "",
+        "has_google_linked": true,
+        "is_active": true,
+        "created_at": "2026-10-29 05:36:20.737755"
+      },
+      "dependencies": {
+        "assessment_results_count": 0,
+        "assignments_count": 0,
+        "predictions_count": 0
+      }
+    },
+    {
+      "user": {
+        "id": 13,
+        "username": "otp_user_1793252180",
+        "email": "otp_1793252180@student.edu",
+        "role": "student",
+        "full_name": "OTP Test Student",
+        "institution": "University Institute of Technology",
+        "department": "Computer Science & Engineering",
+        "program": "B.Tech / B.S. in Computer Science",
+        "academic_year": "Year 3 (Junior)",
+        "avatar_url": null,
+        "phone": "",
+        "bio": "",
+        "has_google_linked": false,
+        "is_active": true,
+        "created_at": "2026-10-29 05:36:21.052577"
+      },
+      "dependencies": {
+        "assessment_results_count": 0,
+        "assignments_count": 0,
+        "predictions_count": 0
+      }
+    },
+    {
+      "user": {
+        "id": 14,
+        "username": "verify_student_1793252317",
+        "email": "student_1793252317@university.edu",
+        "role": "student",
+        "full_name": "Verified Student Test",
+        "institution": "University Institute of Technology",
+        "department": "Computer Science & Engineering",
+        "program": "B.Tech / B.S. in Computer Science",
+        "academic_year": "Year 3 (Junior)",
+        "avatar_url": null,
+        "phone": "",
+        "bio": "",
+        "has_google_linked": false,
+        "is_active": true,
+        "created_at": "2026-10-29 05:38:38.587794"
+      },
+      "dependencies": {
+        "assessment_results_count": 0,
+        "assignments_count": 0,
+        "predictions_count": 0
+      }
+    },
+    {
+      "user": {
+        "id": 15,
+        "username": "verify_inst_1793252319",
+        "email": "inst_1793252319@university.edu",
+        "role": "instructor",
+        "full_name": "Verified Instructor Test",
+        "institution": "University Institute of Technology",
+        "department": "Computer Science & Engineering",
+        "program": "B.Tech / B.S. in Computer Science",
+        "academic_year": "Year 3 (Junior)",
+        "avatar_url": null,
+        "phone": "",
+        "bio": "",
+        "has_google_linked": false,
+        "is_active": true,
+        "created_at": "2026-10-29 05:38:39.455050"
+      },
+      "dependencies": {
+        "assessment_results_count": 0,
+        "assignments_count": 0,
+        "predictions_count": 0
+      }
+    },
+    {
+      "user": {
+        "id": 16,
+        "username": "otp_user_1793252320",
+        "email": "otp_1793252320@student.edu",
+        "role": "student",
+        "full_name": "OTP Test Student",
+        "institution": "University Institute of Technology",
+        "department": "Computer Science & Engineering",
+        "program": "B.Tech / B.S. in Computer Science",
+        "academic_year": "Year 3 (Junior)",
+        "avatar_url": null,
+        "phone": "",
+        "bio": "",
+        "has_google_linked": false,
+        "is_active": true,
+        "created_at": "2026-10-29 05:38:40.303956"
+      },
+      "dependencies": {
+        "assessment_results_count": 0,
+        "assignments_count": 0,
+        "predictions_count": 0
+      }
+    },
+    {
+      "user": {
+        "id": 17,
+        "username": "route_student_1793252321",
+        "email": "route_student_1793252321@student.edu",
+        "role": "student",
+        "full_name": "Route Student Test",
+        "institution": "University Institute of Technology",
+        "department": "Computer Science & Engineering",
+        "program": "B.Tech / B.S. in Computer Science",
+        "academic_year": "Year 3 (Junior)",
+        "avatar_url": null,
+        "phone": "",
+        "bio": "",
+        "has_google_linked": false,
+        "is_active": true,
+        "created_at": "2026-10-29 05:38:41.630297"
+      },
+      "dependencies": {
+        "assessment_results_count": 0,
+        "assignments_count": 0,
+        "predictions_count": 0
+      }
+    },
+    {
+      "user": {
+        "id": 18,
+        "username": "verify_student_1793252424",
+        "email": "student_1793252424@university.edu",
+        "role": "student",
+        "full_name": "Verified Student Test",
+        "institution": "University Institute of Technology",
+        "department": "Computer Science & Engineering",
+        "program": "B.Tech / B.S. in Computer Science",
+        "academic_year": "Year 3 (Junior)",
+        "avatar_url": null,
+        "phone": "",
+        "bio": "",
+        "has_google_linked": false,
+        "is_active": true,
+        "created_at": "2026-10-29 05:40:24.378644"
+      },
+      "dependencies": {
+        "assessment_results_count": 0,
+        "assignments_count": 0,
+        "predictions_count": 0
+      }
+    },
+    {
+      "user": {
+        "id": 19,
+        "username": "verify_inst_1793252424",
+        "email": "inst_1793252424@university.edu",
+        "role": "instructor",
+        "full_name": "Verified Instructor Test",
+        "institution": "University Institute of Technology",
+        "department": "Computer Science & Engineering",
+        "program": "B.Tech / B.S. in Computer Science",
+        "academic_year": "Year 3 (Junior)",
+        "avatar_url": null,
+        "phone": "",
+        "bio": "",
+        "has_google_linked": false,
+        "is_active": true,
+        "created_at": "2026-10-29 05:40:24.899186"
+      },
+      "dependencies": {
+        "assessment_results_count": 0,
+        "assignments_count": 0,
+        "predictions_count": 0
+      }
+    },
+    {
+      "user": {
+        "id": 20,
+        "username": "otp_user_1793252425",
+        "email": "otp_1793252425@student.edu",
+        "role": "student",
+        "full_name": "OTP Test Student",
+        "institution": "University Institute of Technology",
+        "department": "Computer Science & Engineering",
+        "program": "B.Tech / B.S. in Computer Science",
+        "academic_year": "Year 3 (Junior)",
+        "avatar_url": null,
+        "phone": "",
+        "bio": "",
+        "has_google_linked": false,
+        "is_active": true,
+        "created_at": "2026-10-29 05:40:25.567260"
+      },
+      "dependencies": {
+        "assessment_results_count": 0,
+        "assignments_count": 0,
+        "predictions_count": 0
+      }
+    },
+    {
+      "user": {
+        "id": 21,
+        "username": "route_student_1793252426",
+        "email": "route_student_1793252426@student.edu",
+        "role": "student",
+        "full_name": "Route Student Test",
+        "institution": "University Institute of Technology",
+        "department": "Computer Science & Engineering",
+        "program": "B.Tech / B.S. in Computer Science",
+        "academic_year": "Year 3 (Junior)",
+        "avatar_url": null,
+        "phone": "",
+        "bio": "",
+        "has_google_linked": false,
+        "is_active": true,
+        "created_at": "2026-10-29 05:40:26.581623"
+      },
+      "dependencies": {
+        "assessment_results_count": 0,
+        "assignments_count": 0,
+        "predictions_count": 0
+      }
+    },
+    {
+      "user": {
+        "id": 22,
+        "username": "verify_student_1793252600",
+        "email": "student_1793252600@university.edu",
+        "role": "student",
+        "full_name": "Verified Student Test",
+        "institution": "University Institute of Technology",
+        "department": "Computer Science & Engineering",
+        "program": "B.Tech / B.S. in Computer Science",
+        "academic_year": "Year 3 (Junior)",
+        "avatar_url": null,
+        "phone": "",
+        "bio": "",
+        "has_google_linked": false,
+        "is_active": true,
+        "created_at": "2026-10-29 05:43:20.535809"
+      },
+      "dependencies": {
+        "assessment_results_count": 0,
+        "assignments_count": 0,
+        "predictions_count": 0
+      }
+    },
+    {
+      "user": {
+        "id": 23,
+        "username": "verify_inst_1793252600",
+        "email": "inst_1793252600@university.edu",
+        "role": "instructor",
+        "full_name": "Verified Instructor Test",
+        "institution": "University Institute of Technology",
+        "department": "Computer Science & Engineering",
+        "program": "B.Tech / B.S. in Computer Science",
+        "academic_year": "Year 3 (Junior)",
+        "avatar_url": null,
+        "phone": "",
+        "bio": "",
+        "has_google_linked": false,
+        "is_active": true,
+        "created_at": "2026-10-29 05:43:20.830885"
+      },
+      "dependencies": {
+        "assessment_results_count": 0,
+        "assignments_count": 0,
+        "predictions_count": 0
+      }
+    },
+    {
+      "user": {
+        "id": 24,
+        "username": "otp_user_1793252601",
+        "email": "otp_1793252601@student.edu",
+        "role": "student",
+        "full_name": "OTP Test Student",
+        "institution": "University Institute of Technology",
+        "department": "Computer Science & Engineering",
+        "program": "B.Tech / B.S. in Computer Science",
+        "academic_year": "Year 3 (Junior)",
+        "avatar_url": null,
+        "phone": "",
+        "bio": "",
+        "has_google_linked": false,
+        "is_active": true,
+        "created_at": "2026-10-29 05:43:21.299845"
+      },
+      "dependencies": {
+        "assessment_results_count": 0,
+        "assignments_count": 0,
+        "predictions_count": 0
+      }
+    },
+    {
+      "user": {
+        "id": 25,
+        "username": "route_student_1793252602",
+        "email": "route_student_1793252602@student.edu",
+        "role": "student",
+        "full_name": "Route Student Test",
+        "institution": "University Institute of Technology",
+        "department": "Computer Science & Engineering",
+        "program": "B.Tech / B.S. in Computer Science",
+        "academic_year": "Year 3 (Junior)",
+        "avatar_url": null,
+        "phone": "",
+        "bio": "",
+        "has_google_linked": false,
+        "is_active": true,
+        "created_at": "2026-10-29 05:43:22.378001"
+      },
+      "dependencies": {
+        "assessment_results_count": 0,
+        "assignments_count": 0,
+        "predictions_count": 0
+      }
+    },
+    {
+      "user": {
+        "id": 27,
+        "username": "verify_student_1793254274",
+        "email": "student_1793254274@university.edu",
+        "role": "student",
+        "full_name": "Verified Student Test",
+        "institution": "University Institute of Technology",
+        "department": "Computer Science & Engineering",
+        "program": "B.Tech / B.S. in Computer Science",
+        "academic_year": "Year 3 (Junior)",
+        "avatar_url": null,
+        "phone": "",
+        "bio": "",
+        "has_google_linked": false,
+        "is_active": true,
+        "created_at": "2026-10-29 06:11:14.959661"
+      },
+      "dependencies": {
+        "assessment_results_count": 0,
+        "assignments_count": 0,
+        "predictions_count": 0
+      }
+    },
+    {
+      "user": {
+        "id": 28,
+        "username": "verify_inst_1793254275",
+        "email": "inst_1793254275@university.edu",
+        "role": "instructor",
+        "full_name": "Verified Instructor Test",
+        "institution": "University Institute of Technology",
+        "department": "Computer Science & Engineering",
+        "program": "B.Tech / B.S. in Computer Science",
+        "academic_year": "Year 3 (Junior)",
+        "avatar_url": null,
+        "phone": "",
+        "bio": "",
+        "has_google_linked": false,
+        "is_active": true,
+        "created_at": "2026-10-29 06:11:16.190463"
+      },
+      "dependencies": {
+        "assessment_results_count": 0,
+        "assignments_count": 0,
+        "predictions_count": 0
+      }
+    },
+    {
+      "user": {
+        "id": 29,
+        "username": "otp_user_1793254277",
+        "email": "otp_1793254277@student.edu",
+        "role": "student",
+        "full_name": "OTP Test Student",
+        "institution": "University Institute of Technology",
+        "department": "Computer Science & Engineering",
+        "program": "B.Tech / B.S. in Computer Science",
+        "academic_year": "Year 3 (Junior)",
+        "avatar_url": null,
+        "phone": "",
+        "bio": "",
+        "has_google_linked": false,
+        "is_active": true,
+        "created_at": "2026-10-29 06:11:17.507903"
+      },
+      "dependencies": {
+        "assessment_results_count": 0,
+        "assignments_count": 0,
+        "predictions_count": 0
+      }
+    },
+    {
+      "user": {
+        "id": 30,
+        "username": "route_student_1793254279",
+        "email": "route_student_1793254279@student.edu",
+        "role": "student",
+        "full_name": "Route Student Test",
+        "institution": "University Institute of Technology",
+        "department": "Computer Science & Engineering",
+        "program": "B.Tech / B.S. in Computer Science",
+        "academic_year": "Year 3 (Junior)",
+        "avatar_url": null,
+        "phone": "",
+        "bio": "",
+        "has_google_linked": false,
+        "is_active": true,
+        "created_at": "2026-10-29 06:11:19.641215"
+      },
+      "dependencies": {
+        "assessment_results_count": 0,
+        "assignments_count": 0,
+        "predictions_count": 0
+      }
+    },
+    {
+      "user": {
+        "id": 31,
+        "username": "verify_student_1793258428",
+        "email": "student_1793258428@university.edu",
+        "role": "student",
+        "full_name": "Verified Student Test",
+        "institution": "University Institute of Technology",
+        "department": "Computer Science & Engineering",
+        "program": "B.Tech / B.S. in Computer Science",
+        "academic_year": "Year 3 (Junior)",
+        "avatar_url": null,
+        "phone": "",
+        "bio": "",
+        "has_google_linked": false,
+        "is_active": true,
+        "created_at": "2026-10-29 07:20:28.684301"
+      },
+      "dependencies": {
+        "assessment_results_count": 0,
+        "assignments_count": 0,
+        "predictions_count": 0
+      }
+    },
+    {
+      "user": {
+        "id": 32,
+        "username": "verify_inst_1793258428",
+        "email": "inst_1793258428@university.edu",
+        "role": "instructor",
+        "full_name": "Verified Instructor Test",
+        "institution": "University Institute of Technology",
+        "department": "Computer Science & Engineering",
+        "program": "B.Tech / B.S. in Computer Science",
+        "academic_year": "Year 3 (Junior)",
+        "avatar_url": null,
+        "phone": "",
+        "bio": "",
+        "has_google_linked": false,
+        "is_active": true,
+        "created_at": "2026-10-29 07:20:29.084496"
+      },
+      "dependencies": {
+        "assessment_results_count": 0,
+        "assignments_count": 0,
+        "predictions_count": 0
+      }
+    },
+    {
+      "user": {
+        "id": 33,
+        "username": "otp_user_1793258429",
+        "email": "otp_1793258429@student.edu",
+        "role": "student",
+        "full_name": "OTP Test Student",
+        "institution": "University Institute of Technology",
+        "department": "Computer Science & Engineering",
+        "program": "B.Tech / B.S. in Computer Science",
+        "academic_year": "Year 3 (Junior)",
+        "avatar_url": null,
+        "phone": "",
+        "bio": "",
+        "has_google_linked": false,
+        "is_active": true,
+        "created_at": "2026-10-29 07:20:29.592289"
+      },
+      "dependencies": {
+        "assessment_results_count": 0,
+        "assignments_count": 0,
+        "predictions_count": 0
+      }
+    },
+    {
+      "user": {
+        "id": 34,
+        "username": "route_student_1793258430",
+        "email": "route_student_1793258430@student.edu",
+        "role": "student",
+        "full_name": "Route Student Test",
+        "institution": "University Institute of Technology",
+        "department": "Computer Science & Engineering",
+        "program": "B.Tech / B.S. in Computer Science",
+        "academic_year": "Year 3 (Junior)",
+        "avatar_url": null,
+        "phone": "",
+        "bio": "",
+        "has_google_linked": false,
+        "is_active": true,
+        "created_at": "2026-10-29 07:20:30.751445"
+      },
+      "dependencies": {
+        "assessment_results_count": 0,
+        "assignments_count": 0,
+        "predictions_count": 0
+      }
+    },
+    {
+      "user": {
+        "id": 78,
+        "username": "verify_student_1793266508",
+        "email": "student_1793266508@university.edu",
+        "role": "student",
+        "full_name": "Verified Student Test",
+        "institution": "University Institute of Technology",
+        "department": "Computer Science & Engineering",
+        "program": "B.Tech / B.S. in Computer Science",
+        "academic_year": "Year 3 (Junior)",
+        "avatar_url": null,
+        "phone": "",
+        "bio": "",
+        "has_google_linked": false,
+        "is_active": true,
+        "created_at": "2026-10-29 09:35:08.542288"
+      },
+      "dependencies": {
+        "assessment_results_count": 0,
+        "assignments_count": 0,
+        "predictions_count": 0
+      }
+    },
+    {
+      "user": {
+        "id": 79,
+        "username": "verify_inst_1793266508",
+        "email": "inst_1793266508@university.edu",
+        "role": "instructor",
+        "full_name": "Verified Instructor Test",
+        "institution": "University Institute of Technology",
+        "department": "Computer Science & Engineering",
+        "program": "B.Tech / B.S. in Computer Science",
+        "academic_year": "Year 3 (Junior)",
+        "avatar_url": null,
+        "phone": "",
+        "bio": "",
+        "has_google_linked": false,
+        "is_active": true,
+        "created_at": "2026-10-29 09:35:09.200893"
+      },
+      "dependencies": {
+        "assessment_results_count": 0,
+        "assignments_count": 0,
+        "predictions_count": 0
+      }
+    },
+    {
+      "user": {
+        "id": 80,
+        "username": "otp_user_1793266509",
+        "email": "otp_1793266509@student.edu",
+        "role": "student",
+        "full_name": "OTP Test Student",
+        "institution": "University Institute of Technology",
+        "department": "Computer Science & Engineering",
+        "program": "B.Tech / B.S. in Computer Science",
+        "academic_year": "Year 3 (Junior)",
+        "avatar_url": null,
+        "phone": "",
+        "bio": "",
+        "has_google_linked": false,
+        "is_active": true,
+        "created_at": "2026-10-29 09:35:10.265222"
+      },
+      "dependencies": {
+        "assessment_results_count": 0,
+        "assignments_count": 0,
+        "predictions_count": 0
+      }
+    },
+    {
+      "user": {
+        "id": 81,
+        "username": "route_student_1793266512",
+        "email": "route_student_1793266512@student.edu",
+        "role": "student",
+        "full_name": "Route Student Test",
+        "institution": "University Institute of Technology",
+        "department": "Computer Science & Engineering",
+        "program": "B.Tech / B.S. in Computer Science",
+        "academic_year": "Year 3 (Junior)",
+        "avatar_url": null,
+        "phone": "",
+        "bio": "",
+        "has_google_linked": false,
+        "is_active": true,
+        "created_at": "2026-10-29 09:35:12.304653"
+      },
+      "dependencies": {
+        "assessment_results_count": 0,
+        "assignments_count": 0,
+        "predictions_count": 0
+      }
+    },
+    {
+      "user": {
+        "id": 82,
+        "username": "verify_student_1793275406",
+        "email": "student_1793275406@university.edu",
+        "role": "student",
+        "full_name": "Verified Student Test",
+        "institution": "University Institute of Technology",
+        "department": "Computer Science & Engineering",
+        "program": "B.Tech / B.S. in Computer Science",
+        "academic_year": "Year 3 (Junior)",
+        "avatar_url": null,
+        "phone": "",
+        "bio": "",
+        "has_google_linked": false,
+        "is_active": true,
+        "created_at": "2026-10-29 12:03:26.293944"
+      },
+      "dependencies": {
+        "assessment_results_count": 0,
+        "assignments_count": 0,
+        "predictions_count": 0
+      }
+    },
+    {
+      "user": {
+        "id": 83,
+        "username": "verify_inst_1793275406",
+        "email": "inst_1793275406@university.edu",
+        "role": "instructor",
+        "full_name": "Verified Instructor Test",
+        "institution": "University Institute of Technology",
+        "department": "Computer Science & Engineering",
+        "program": "B.Tech / B.S. in Computer Science",
+        "academic_year": "Year 3 (Junior)",
+        "avatar_url": null,
+        "phone": "",
+        "bio": "",
+        "has_google_linked": false,
+        "is_active": true,
+        "created_at": "2026-10-29 12:03:26.642572"
+      },
+      "dependencies": {
+        "assessment_results_count": 0,
+        "assignments_count": 0,
+        "predictions_count": 0
+      }
+    },
+    {
+      "user": {
+        "id": 84,
+        "username": "otp_user_1793275407",
+        "email": "otp_1793275407@student.edu",
+        "role": "student",
+        "full_name": "OTP Test Student",
+        "institution": "University Institute of Technology",
+        "department": "Computer Science & Engineering",
+        "program": "B.Tech / B.S. in Computer Science",
+        "academic_year": "Year 3 (Junior)",
+        "avatar_url": null,
+        "phone": "",
+        "bio": "",
+        "has_google_linked": false,
+        "is_active": true,
+        "created_at": "2026-10-29 12:03:27.287467"
+      },
+      "dependencies": {
+        "assessment_results_count": 0,
+        "assignments_count": 0,
+        "predictions_count": 0
+      }
+    },
+    {
+      "user": {
+        "id": 85,
+        "username": "route_student_1793275408",
+        "email": "route_student_1793275408@student.edu",
+        "role": "student",
+        "full_name": "Route Student Test",
+        "institution": "University Institute of Technology",
+        "department": "Computer Science & Engineering",
+        "program": "B.Tech / B.S. in Computer Science",
+        "academic_year": "Year 3 (Junior)",
+        "avatar_url": null,
+        "phone": "",
+        "bio": "",
+        "has_google_linked": false,
+        "is_active": false,
+        "created_at": "2026-10-29 12:03:28.822600"
+      },
+      "dependencies": {
+        "assessment_results_count": 0,
+        "assignments_count": 0,
+        "predictions_count": 0
+      }
+    }
+  ]
+}

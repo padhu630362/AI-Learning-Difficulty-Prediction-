@@ -1,0 +1,34 @@
+{
+  "version": 1.1,
+  "atDirectives": [
+    {
+      "name": "@tailwind",
+      "description": "Tailwind directive to insert Tailwind utility styles."
+    },
+    {
+      "name": "@apply",
+      "description": "Inline any existing utility classes into your own custom CSS."
+    },
+    {
+      "name": "@layer",
+      "description": "Tell Tailwind which bucket a set of custom styles belong to."
+    },
+    {
+      "name": "@responsive",
+      "description": "Generate responsive variants of your own classes."
+    },
+    {
+      "name": "@screen",
+      "description": "Create media queries that reference your breakpoints by name."
+    },
+    {
+      "name": "@variants",
+      "description": "Generate hover, focus, and other variants of your custom CSS."
+    },
+    {
+      "name": "@config",
+      "description": "Specify which config file Tailwind should use when compiling this CSS file."
+    }
+  ]
+}
+

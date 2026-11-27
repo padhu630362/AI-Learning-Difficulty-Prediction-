@@ -7,10 +7,10 @@ const ProtectedRoute = ({ allowedRoles = [] }) => {
 
   if (loading) {
     return (
-      <div className="min-h-screen flex items-center justify-center bg-slate-50">
+      <div className="min-h-screen flex items-center justify-center bg-ivory-50 dark:bg-forest-980">
         <div className="flex flex-col items-center space-y-3">
-          <div className="w-10 h-10 border-4 border-indigo-600 border-t-transparent rounded-full animate-spin"></div>
-          <p className="text-sm font-medium text-slate-500">Authenticating session...</p>
+          <div className="w-10 h-10 border-4 border-emerald-600 dark:border-gold-400 border-t-transparent rounded-full animate-spin"></div>
+          <p className="text-sm font-medium text-forest-600 dark:text-forest-400">Authenticating session...</p>
         </div>
       </div>
     );

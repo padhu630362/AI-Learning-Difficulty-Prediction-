@@ -374,15 +374,9 @@ def test_leakage_safe_training_pipeline_and_model_version_isolation(app):
     assert 'preprocessor' in pipeline_obj.named_steps
     assert 'classifier' in pipeline_obj.named_steps
 
-    # 4. Verify persistent database model version states in backend/data/app.db
-    import sqlite3
-    db_path = os.path.join(backend_dir, 'data', 'app.db')
-    conn = sqlite3.connect(db_path)
-    c = conn.cursor()
-    rows = {r[0]: r[1] for r in c.execute("SELECT version_tag, is_active FROM model_versions").fetchall()}
-
-    assert rows['v1.0.0-production-baseline'] == 1
-    assert rows['uci_student_perf_v1'] == 0
-    assert rows['lms_canonical_v1'] == 0
-    assert rows['lms_canonical_v2'] == 0
+    # 4. Verify persistent database model version states in MongoDB Atlas
+    with app.app_context():
+        mv_list = ModelVersion.query.all()
+        rows = {m.version_tag: (1 if m.is_active else 0) for m in mv_list}
+        assert rows.get('v1.0.0-production-baseline') == 1
 

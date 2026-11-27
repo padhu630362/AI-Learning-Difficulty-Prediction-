@@ -1,0 +1,134 @@
+[
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf437534"
+    },
+    "id": 1,
+    "conversation_id": 1,
+    "sender_id": 2,
+    "content": "Hello Student, your Atlas assessment is ready.",
+    "is_read": 0,
+    "created_at": "2026-10-29 02:59:52.320360"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf437535"
+    },
+    "id": 2,
+    "conversation_id": 2,
+    "sender_id": 2,
+    "content": "Hello Student, your Atlas assessment is ready.",
+    "is_read": 0,
+    "created_at": "2026-10-29 03:01:52.133088"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf437536"
+    },
+    "id": 3,
+    "conversation_id": 3,
+    "sender_id": 2,
+    "content": "Hello Student, your Atlas assessment is ready.",
+    "is_read": 0,
+    "created_at": "2026-10-29 03:02:29.178269"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf437537"
+    },
+    "id": 4,
+    "conversation_id": 4,
+    "sender_id": 2,
+    "content": "Hello Student, your Atlas assessment is ready.",
+    "is_read": 0,
+    "created_at": "2026-10-29 03:02:58.088919"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf437538"
+    },
+    "id": 5,
+    "conversation_id": 5,
+    "sender_id": 2,
+    "content": "Hello Student, your Atlas assessment is ready.",
+    "is_read": 0,
+    "created_at": "2026-10-29 03:03:35.080291"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf437539"
+    },
+    "id": 6,
+    "conversation_id": 6,
+    "sender_id": 2,
+    "content": "Hello Student, your Atlas assessment is ready.",
+    "is_read": 0,
+    "created_at": "2026-10-29 03:04:22.197988"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf43753a"
+    },
+    "id": 7,
+    "conversation_id": 7,
+    "sender_id": 2,
+    "content": "Hello Student, your Atlas assessment is ready.",
+    "is_read": 0,
+    "created_at": "2026-10-29 03:04:48.562015"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf43753b"
+    },
+    "id": 8,
+    "conversation_id": 8,
+    "sender_id": 2,
+    "content": "Hello Student, your Atlas assessment is ready.",
+    "is_read": 0,
+    "created_at": "2026-10-29 03:05:53.774406"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf43753c"
+    },
+    "id": 9,
+    "conversation_id": 9,
+    "sender_id": 2,
+    "content": "Hello Student, your Atlas assessment is ready.",
+    "is_read": 0,
+    "created_at": "2026-10-29 03:08:28.488728"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf43753d"
+    },
+    "id": 10,
+    "conversation_id": 10,
+    "sender_id": 2,
+    "content": "Hello Student, your Atlas assessment is ready.",
+    "is_read": 0,
+    "created_at": "2026-10-29 05:40:41.242549"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dd0bb9122d3681842ea5"
+    },
+    "id": 11,
+    "content": "Hello Student, your Atlas assessment is ready.",
+    "conversation_id": 11,
+    "created_at": "2026-10-29T05:43:39.670476",
+    "is_read": false,
+    "sender_id": 2
+  },
+  {
+    "_id": {
+      "$oid": "6ae2e395b9122d3681843f30"
+    },
+    "id": 12,
+    "content": "Hello Student, your Atlas assessment is ready.",
+    "conversation_id": 12,
+    "created_at": "2026-10-29T06:11:33.527911",
+    "is_read": false,
+    "sender_id": 2
+  }
+]

@@ -1,0 +1,202 @@
+{
+  "version_tag": "oulad_candidate_v1",
+  "dataset": "Open University Learning Analytics Dataset (OULAD)",
+  "evaluation_level": "Enrollment-level (grouped by unique student)",
+  "total_enrollments": 32593,
+  "train_enrollments": 26122,
+  "test_enrollments": 6471,
+  "train_students": 23028,
+  "test_students": 5757,
+  "student_overlap": 0,
+  "class_distribution": {
+    "overall": {
+      "Low": 15385,
+      "High": 10156,
+      "Moderate": 7052
+    },
+    "test": {
+      "Low": 3073,
+      "High": 1955,
+      "Moderate": 1443
+    }
+  },
+  "models": {
+    "LogisticRegression": {
+      "cv_5fold": {
+        "accuracy_mean": 0.6764,
+        "accuracy_std": 0.0063,
+        "f1_macro_mean": 0.642,
+        "f1_macro_std": 0.0063
+      },
+      "held_out_test": {
+        "accuracy": 0.6758,
+        "macro_f1": 0.6431,
+        "weighted_f1": 0.6818,
+        "macro_precision": 0.6533,
+        "macro_recall": 0.64,
+        "confusion_matrix": {
+          "labels": [
+            "Low",
+            "Moderate",
+            "High"
+          ],
+          "matrix": [
+            [
+              2400,
+              623,
+              50
+            ],
+            [
+              420,
+              715,
+              308
+            ],
+            [
+              281,
+              416,
+              1258
+            ]
+          ]
+        },
+        "per_class_metrics": {
+          "Low": {
+            "precision": 0.7739,
+            "recall": 0.781,
+            "f1": 0.7775,
+            "support": 3073
+          },
+          "Moderate": {
+            "precision": 0.4076,
+            "recall": 0.4955,
+            "f1": 0.4473,
+            "support": 1443
+          },
+          "High": {
+            "precision": 0.7785,
+            "recall": 0.6435,
+            "f1": 0.7046,
+            "support": 1955
+          }
+        }
+      }
+    },
+    "DecisionTree": {
+      "cv_5fold": {
+        "accuracy_mean": 0.653,
+        "accuracy_std": 0.0041,
+        "f1_macro_mean": 0.6247,
+        "f1_macro_std": 0.0072
+      },
+      "held_out_test": {
+        "accuracy": 0.6634,
+        "macro_f1": 0.6323,
+        "weighted_f1": 0.6717,
+        "macro_precision": 0.6566,
+        "macro_recall": 0.6288,
+        "confusion_matrix": {
+          "labels": [
+            "Low",
+            "Moderate",
+            "High"
+          ],
+          "matrix": [
+            [
+              2411,
+              638,
+              24
+            ],
+            [
+              438,
+              766,
+              239
+            ],
+            [
+              282,
+              557,
+              1116
+            ]
+          ]
+        },
+        "per_class_metrics": {
+          "Low": {
+            "precision": 0.77,
+            "recall": 0.7846,
+            "f1": 0.7772,
+            "support": 3073
+          },
+          "Moderate": {
+            "precision": 0.3906,
+            "recall": 0.5308,
+            "f1": 0.4501,
+            "support": 1443
+          },
+          "High": {
+            "precision": 0.8093,
+            "recall": 0.5708,
+            "f1": 0.6695,
+            "support": 1955
+          }
+        }
+      }
+    },
+    "RandomForest": {
+      "cv_5fold": {
+        "accuracy_mean": 0.695,
+        "accuracy_std": 0.0068,
+        "f1_macro_mean": 0.6494,
+        "f1_macro_std": 0.0078
+      },
+      "held_out_test": {
+        "accuracy": 0.6997,
+        "macro_f1": 0.6599,
+        "weighted_f1": 0.7009,
+        "macro_precision": 0.6732,
+        "macro_recall": 0.6545,
+        "confusion_matrix": {
+          "labels": [
+            "Low",
+            "Moderate",
+            "High"
+          ],
+          "matrix": [
+            [
+              2578,
+              473,
+              22
+            ],
+            [
+              462,
+              700,
+              281
+            ],
+            [
+              283,
+              422,
+              1250
+            ]
+          ]
+        },
+        "per_class_metrics": {
+          "Low": {
+            "precision": 0.7758,
+            "recall": 0.8389,
+            "f1": 0.8061,
+            "support": 3073
+          },
+          "Moderate": {
+            "precision": 0.4389,
+            "recall": 0.4851,
+            "f1": 0.4608,
+            "support": 1443
+          },
+          "High": {
+            "precision": 0.8049,
+            "recall": 0.6394,
+            "f1": 0.7127,
+            "support": 1955
+          }
+        }
+      }
+    }
+  }
+}

@@ -63,6 +63,49 @@ def test_readiness_probe(client):
     assert data['database'] == 'connected'
     assert data['model_ready'] is True
 
+def test_health_and_readiness_trailing_slashes_and_aliases(client):
+    # Verify trailing slash tolerance
+    res_health_slash = client.get('/api/health/')
+    assert res_health_slash.status_code == 200
+    assert res_health_slash.get_json()['status'] == 'healthy'
+
+    res_ready_slash = client.get('/api/ready/')
+    assert res_ready_slash.status_code == 200
+    assert res_ready_slash.get_json()['status'] == 'ready'
+
+    # Verify root aliases (/health, /ready)
+    res_health_alias = client.get('/health')
+    assert res_health_alias.status_code == 200
+    assert res_health_alias.get_json()['status'] == 'healthy'
+
+    res_ready_alias = client.get('/ready')
+    assert res_ready_alias.status_code == 200
+    assert res_ready_alias.get_json()['status'] == 'ready'
+
+def test_readiness_probe_degraded_when_dependencies_fail(client, monkeypatch):
+    from backend.ml.predictor import MLPredictor
+    from backend.extensions import db
+
+    # 1. Simulate DB failure
+    from backend.database.mongo import MongoManager
+    monkeypatch.setattr(MongoManager, "is_connected", property(lambda self: False))
+    res_db_fail = client.get('/api/ready')
+    assert res_db_fail.status_code == 503
+    data = res_db_fail.get_json()
+    assert data['status'] == 'degraded'
+    assert data['database'] == 'unavailable'
+
+    # Undo DB failure mock
+    monkeypatch.undo()
+
+    # 2. Simulate model unready
+    monkeypatch.setattr(MLPredictor, "is_ready", lambda self: False)
+    res_model_fail = client.get('/api/ready')
+    assert res_model_fail.status_code == 503
+    data_model = res_model_fail.get_json()
+    assert data_model['status'] == 'degraded'
+    assert data_model['model_ready'] is False
+
 def test_rate_limiter_protection(client):
     from backend.utils.rate_limiter import reset_rate_limits
     reset_rate_limits()

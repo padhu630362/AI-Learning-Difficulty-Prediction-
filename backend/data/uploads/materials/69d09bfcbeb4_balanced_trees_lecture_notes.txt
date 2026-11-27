@@ -1,0 +1,9 @@
+Introduction to Balanced Search Trees and Red-Black Trees.
+
+A red-black tree is a specialized binary search tree used in computer science to organize data that can be compared. Every node has a color attribute, either red or black. These color attributes ensure that no path from root to leaf is more than twice as long as any other path, guaranteeing O(log n) time complexity for search, insertion, and deletion operations.
+
+Properties of Red-Black Trees:
+1. Every node is either red or black.
+2. The root node is always black.
+3. If a node is red, both of its children must be black.
+4. Every path from a given node to any of its descendant NIL nodes contains the same number of black nodes.

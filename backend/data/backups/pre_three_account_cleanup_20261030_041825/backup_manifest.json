@@ -1,0 +1,112 @@
+{
+  "created_at": "2026-10-30T04:18:26.590814",
+  "database": "edupredict_db",
+  "total_documents": 414,
+  "collections": {
+    "notifications": {
+      "count": 39,
+      "size_bytes": 16264,
+      "file": "notifications.json"
+    },
+    "topic_materials": {
+      "count": 20,
+      "size_bytes": 29233,
+      "file": "topic_materials.json"
+    },
+    "model_versions": {
+      "count": 4,
+      "size_bytes": 9445,
+      "file": "model_versions.json"
+    },
+    "study_recommendations": {
+      "count": 22,
+      "size_bytes": 12729,
+      "file": "study_recommendations.json"
+    },
+    "practice_quiz_sessions": {
+      "count": 2,
+      "size_bytes": 7010,
+      "file": "practice_quiz_sessions.json"
+    },
+    "prediction_records": {
+      "count": 37,
+      "size_bytes": 27767,
+      "file": "prediction_records.json"
+    },
+    "subjects": {
+      "count": 48,
+      "size_bytes": 16417,
+      "file": "subjects.json"
+    },
+    "chat_messages": {
+      "count": 23,
+      "size_bytes": 6585,
+      "file": "chat_messages.json"
+    },
+    "student_assessment_results": {
+      "count": 24,
+      "size_bytes": 17869,
+      "file": "student_assessment_results.json"
+    },
+    "counters": {
+      "count": 23,
+      "size_bytes": 1345,
+      "file": "counters.json"
+    },
+    "instructor_alerts": {
+      "count": 7,
+      "size_bytes": 3617,
+      "file": "instructor_alerts.json"
+    },
+    "assessments": {
+      "count": 14,
+      "size_bytes": 14518,
+      "file": "assessments.json"
+    },
+    "alert_follow_ups": {
+      "count": 1,
+      "size_bytes": 348,
+      "file": "alert_follow_ups.json"
+    },
+    "student_instructor_assignments": {
+      "count": 2,
+      "size_bytes": 620,
+      "file": "student_instructor_assignments.json"
+    },
+    "topics": {
+      "count": 39,
+      "size_bytes": 15085,
+      "file": "topics.json"
+    },
+    "conversations": {
+      "count": 20,
+      "size_bytes": 3844,
+      "file": "conversations.json"
+    },
+    "password_reset_otps": {
+      "count": 0,
+      "size_bytes": 2,
+      "file": "password_reset_otps.json"
+    },
+    "users": {
+      "count": 46,
+      "size_bytes": 26320,
+      "file": "users.json"
+    },
+    "dataset_records": {
+      "count": 2,
+      "size_bytes": 1810,
+      "file": "dataset_records.json"
+    },
+    "conversation_participants": {
+      "count": 39,
+      "size_bytes": 7933,
+      "file": "conversation_participants.json"
+    },
+    "practice_quiz_attempts": {
+      "count": 2,
+      "size_bytes": 9295,
+      "file": "practice_quiz_attempts.json"
+    }
+  }
+}

@@ -6,6 +6,7 @@ from backend.utils.decorators import token_required
 
 recommendations_bp = Blueprint('recommendations', __name__)
 
+@recommendations_bp.route('', methods=['GET'])
 @recommendations_bp.route('/my-recommendations', methods=['GET'])
 @token_required
 def get_my_recommendations():
@@ -28,10 +29,12 @@ def get_student_recommendations(student_id):
 
     query = StudyRecommendation.query.filter_by(student_id=student_id)
 
-    # If instructor, restrict to subjects they teach
+    # If instructor, check assignment or taught subjects
     if request.current_user.role == 'instructor':
-        taught_ids = [s.id for s in Subject.query.filter_by(instructor_id=request.current_user.id).all()]
-        query = query.filter(StudyRecommendation.subject_id.in_(taught_ids))
+        from backend.models.academic import is_instructor_authorized_for_student
+        if not is_instructor_authorized_for_student(request.current_user.id, student_id):
+            taught_ids = [s.id for s in Subject.query.filter_by(instructor_id=request.current_user.id).all()]
+            query = query.filter(StudyRecommendation.subject_id.in_(taught_ids))
 
     recs = query.order_by(StudyRecommendation.created_at.desc()).all()
     return jsonify({'recommendations': [r.to_dict() for r in recs]}), 200

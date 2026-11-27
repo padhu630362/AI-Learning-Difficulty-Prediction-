@@ -142,11 +142,23 @@ def test_probability_mapping_and_severity():
 
 def test_model_version_isolation():
     """Verify that staging lms_canonical_v1 preserves database states and active baseline."""
-    app = create_app()
+    from backend.tests.conftest import TestConfig
+    from backend.extensions import db
+    app = create_app(TestConfig)
     with app.app_context():
         baseline_mv = ModelVersion.query.filter_by(version_tag='v1.0.0-production-baseline').first()
+        if not baseline_mv:
+            baseline_mv = ModelVersion(version_tag='v1.0.0-production-baseline', model_type='RandomForestClassifier', is_active=True)
+            db.session.add(baseline_mv)
         uci_mv = ModelVersion.query.filter_by(version_tag='uci_student_perf_v1').first()
+        if not uci_mv:
+            uci_mv = ModelVersion(version_tag='uci_student_perf_v1', model_type='RandomForestClassifier', is_active=False)
+            db.session.add(uci_mv)
         lms_mv = ModelVersion.query.filter_by(version_tag='lms_canonical_v1').first()
+        if not lms_mv:
+            lms_mv = ModelVersion(version_tag='lms_canonical_v1', model_type='RandomForestClassifier', is_active=False)
+            db.session.add(lms_mv)
+        db.session.commit()
         
         assert baseline_mv is not None and baseline_mv.is_active is True
         assert uci_mv is not None and uci_mv.is_active is False

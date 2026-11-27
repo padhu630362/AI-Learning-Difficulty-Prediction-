@@ -60,10 +60,36 @@ export default {
         sans: ['Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'Roboto', 'sans-serif'],
       },
       boxShadow: {
-        'gold-glow': '0 0 25px -5px rgba(207, 162, 55, 0.25)',
-        'emerald-glow': '0 0 25px -5px rgba(16, 185, 129, 0.25)',
+        'card-soft': '0 1px 3px 0 rgba(23, 54, 40, 0.05), 0 1px 2px -1px rgba(23, 54, 40, 0.05)',
+        'card-hover': '0 10px 25px -5px rgba(23, 54, 40, 0.08), 0 8px 10px -6px rgba(23, 54, 40, 0.04)',
         'card-morning': '0 4px 20px -2px rgba(23, 54, 40, 0.05), 0 2px 6px -1px rgba(23, 54, 40, 0.03)',
         'card-night': '0 4px 20px -2px rgba(0, 0, 0, 0.4), 0 2px 6px -1px rgba(0, 0, 0, 0.2)',
+        'gold-glow': '0 0 25px -5px rgba(207, 162, 55, 0.25)',
+        'emerald-glow': '0 0 25px -5px rgba(16, 185, 129, 0.25)',
+      },
+      keyframes: {
+        fadeIn: {
+          '0%': { opacity: '0' },
+          '100%': { opacity: '1' },
+        },
+        fadeInUp: {
+          '0%': { opacity: '0', transform: 'translateY(8px)' },
+          '100%': { opacity: '1', transform: 'translateY(0)' },
+        },
+        scaleIn: {
+          '0%': { opacity: '0', transform: 'scale(0.96)' },
+          '100%': { opacity: '1', transform: 'scale(1)' },
+        },
+        slideInRight: {
+          '0%': { opacity: '0', transform: 'translateX(16px)' },
+          '100%': { opacity: '1', transform: 'translateX(0)' },
+        },
+      },
+      animation: {
+        'fade-in': 'fadeIn 0.25s ease-out forwards',
+        'fade-in-up': 'fadeInUp 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards',
+        'scale-in': 'scaleIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards',
+        'slide-in-right': 'slideInRight 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards',
       },
     },
   },

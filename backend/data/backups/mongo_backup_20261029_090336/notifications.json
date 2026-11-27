@@ -1,0 +1,158 @@
+[
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf43753e"
+    },
+    "id": 1,
+    "user_id": 4,
+    "title": "Atlas Academic Alert",
+    "message": "A new topic analysis report is available in Atlas.",
+    "notification_type": "academic",
+    "link_url": "/student/analysis",
+    "is_read": 0,
+    "created_at": "2026-10-29 02:59:52.459647"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf43753f"
+    },
+    "id": 2,
+    "user_id": 4,
+    "title": "Atlas Academic Alert",
+    "message": "A new topic analysis report is available in Atlas.",
+    "notification_type": "academic",
+    "link_url": "/student/analysis",
+    "is_read": 0,
+    "created_at": "2026-10-29 03:01:52.270287"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf437540"
+    },
+    "id": 3,
+    "user_id": 4,
+    "title": "Atlas Academic Alert",
+    "message": "A new topic analysis report is available in Atlas.",
+    "notification_type": "academic",
+    "link_url": "/student/analysis",
+    "is_read": 0,
+    "created_at": "2026-10-29 03:02:29.359445"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf437541"
+    },
+    "id": 4,
+    "user_id": 4,
+    "title": "Atlas Academic Alert",
+    "message": "A new topic analysis report is available in Atlas.",
+    "notification_type": "academic",
+    "link_url": "/student/analysis",
+    "is_read": 0,
+    "created_at": "2026-10-29 03:02:58.234890"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf437542"
+    },
+    "id": 5,
+    "user_id": 4,
+    "title": "Atlas Academic Alert",
+    "message": "A new topic analysis report is available in Atlas.",
+    "notification_type": "academic",
+    "link_url": "/student/analysis",
+    "is_read": 0,
+    "created_at": "2026-10-29 03:03:35.213191"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf437543"
+    },
+    "id": 6,
+    "user_id": 4,
+    "title": "Atlas Academic Alert",
+    "message": "A new topic analysis report is available in Atlas.",
+    "notification_type": "academic",
+    "link_url": "/student/analysis",
+    "is_read": 0,
+    "created_at": "2026-10-29 03:04:22.342313"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf437544"
+    },
+    "id": 7,
+    "user_id": 4,
+    "title": "Atlas Academic Alert",
+    "message": "A new topic analysis report is available in Atlas.",
+    "notification_type": "academic",
+    "link_url": "/student/analysis",
+    "is_read": 0,
+    "created_at": "2026-10-29 03:04:48.721873"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf437545"
+    },
+    "id": 8,
+    "user_id": 4,
+    "title": "Atlas Academic Alert",
+    "message": "A new topic analysis report is available in Atlas.",
+    "notification_type": "academic",
+    "link_url": "/student/analysis",
+    "is_read": 0,
+    "created_at": "2026-10-29 03:05:53.916362"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf437546"
+    },
+    "id": 9,
+    "user_id": 4,
+    "title": "Atlas Academic Alert",
+    "message": "A new topic analysis report is available in Atlas.",
+    "notification_type": "academic",
+    "link_url": "/student/analysis",
+    "is_read": 0,
+    "created_at": "2026-10-29 03:08:28.612104"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf437547"
+    },
+    "id": 10,
+    "user_id": 4,
+    "title": "Atlas Academic Alert",
+    "message": "A new topic analysis report is available in Atlas.",
+    "notification_type": "academic",
+    "link_url": "/student/analysis",
+    "is_read": 0,
+    "created_at": "2026-10-29 05:40:41.425963"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dd0bb9122d3681842ea6"
+    },
+    "id": 11,
+    "created_at": "2026-10-29T05:43:39.787202",
+    "is_read": false,
+    "link_url": "/student/analysis",
+    "message": "A new topic analysis report is available in Atlas.",
+    "notification_type": "academic",
+    "title": "Atlas Academic Alert",
+    "user_id": 4
+  },
+  {
+    "_id": {
+      "$oid": "6ae2e395b9122d3681843f31"
+    },
+    "id": 12,
+    "created_at": "2026-10-29T06:11:33.776035",
+    "is_read": false,
+    "link_url": "/student/analysis",
+    "message": "A new topic analysis report is available in Atlas.",
+    "notification_type": "academic",
+    "title": "Atlas Academic Alert",
+    "user_id": 4
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf437520"
+    },
+    "conversation_id": 1,
+    "user_id": 2,
+    "joined_at": "2026-10-29 02:59:52.325141",
+    "last_read_at": "2026-10-29 02:59:52.325141"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf437521"
+    },
+    "conversation_id": 1,
+    "user_id": 4,
+    "joined_at": "2026-10-29 02:59:52.325141",
+    "last_read_at": "2026-10-29 02:59:52.325141"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf437522"
+    },
+    "conversation_id": 2,
+    "user_id": 2,
+    "joined_at": "2026-10-29 03:01:52.135088",
+    "last_read_at": "2026-10-29 03:01:52.135088"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf437523"
+    },
+    "conversation_id": 2,
+    "user_id": 4,
+    "joined_at": "2026-10-29 03:01:52.135088",
+    "last_read_at": "2026-10-29 03:01:52.135088"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf437524"
+    },
+    "conversation_id": 3,
+    "user_id": 2,
+    "joined_at": "2026-10-29 03:02:29.180286",
+    "last_read_at": "2026-10-29 03:02:29.180286"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf437525"
+    },
+    "conversation_id": 3,
+    "user_id": 4,
+    "joined_at": "2026-10-29 03:02:29.180286",
+    "last_read_at": "2026-10-29 03:02:29.180286"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf437526"
+    },
+    "conversation_id": 4,
+    "user_id": 2,
+    "joined_at": "2026-10-29 03:02:58.091942",
+    "last_read_at": "2026-10-29 03:02:58.091942"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf437527"
+    },
+    "conversation_id": 4,
+    "user_id": 4,
+    "joined_at": "2026-10-29 03:02:58.091942",
+    "last_read_at": "2026-10-29 03:02:58.091942"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf437528"
+    },
+    "conversation_id": 5,
+    "user_id": 2,
+    "joined_at": "2026-10-29 03:03:35.082296",
+    "last_read_at": "2026-10-29 03:03:35.082296"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf437529"
+    },
+    "conversation_id": 5,
+    "user_id": 4,
+    "joined_at": "2026-10-29 03:03:35.082296",
+    "last_read_at": "2026-10-29 03:03:35.082296"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf43752a"
+    },
+    "conversation_id": 6,
+    "user_id": 2,
+    "joined_at": "2026-10-29 03:04:22.201516",
+    "last_read_at": "2026-10-29 03:04:22.201516"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf43752b"
+    },
+    "conversation_id": 6,
+    "user_id": 4,
+    "joined_at": "2026-10-29 03:04:22.201516",
+    "last_read_at": "2026-10-29 03:04:22.201516"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf43752c"
+    },
+    "conversation_id": 7,
+    "user_id": 2,
+    "joined_at": "2026-10-29 03:04:48.566013",
+    "last_read_at": "2026-10-29 03:04:48.566013"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf43752d"
+    },
+    "conversation_id": 7,
+    "user_id": 4,
+    "joined_at": "2026-10-29 03:04:48.566013",
+    "last_read_at": "2026-10-29 03:04:48.566013"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf43752e"
+    },
+    "conversation_id": 8,
+    "user_id": 2,
+    "joined_at": "2026-10-29 03:05:53.776556",
+    "last_read_at": "2026-10-29 03:05:53.776556"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf43752f"
+    },
+    "conversation_id": 8,
+    "user_id": 4,
+    "joined_at": "2026-10-29 03:05:53.776556",
+    "last_read_at": "2026-10-29 03:05:53.776556"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf437530"
+    },
+    "conversation_id": 9,
+    "user_id": 2,
+    "joined_at": "2026-10-29 03:08:28.490729",
+    "last_read_at": "2026-10-29 03:08:28.490729"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf437531"
+    },
+    "conversation_id": 9,
+    "user_id": 4,
+    "joined_at": "2026-10-29 03:08:28.490729",
+    "last_read_at": "2026-10-29 03:08:28.490729"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf437532"
+    },
+    "conversation_id": 10,
+    "user_id": 2,
+    "joined_at": "2026-10-29 05:40:41.245584",
+    "last_read_at": "2026-10-29 05:40:41.245584"
+  },
+  {
+    "_id": {
+      "$oid": "6ae2dc90f789640faf437533"
+    },
+    "conversation_id": 10,
+    "user_id": 4,
+    "joined_at": "2026-10-29 05:40:41.245584",
+    "last_read_at": "2026-10-29 05:40:41.245584"
+  }
+]

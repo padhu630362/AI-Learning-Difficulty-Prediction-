@@ -1,0 +1,13 @@
+﻿{
+  "name": "edupredict-ai",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "backend": "venv\\Scripts\\python.exe -m backend.app",
+    "frontend": "npm --prefix frontend run dev -- --host 0.0.0.0 --port 5173 --strictPort",
+    "dev": "concurrently -k -n BACKEND,FRONTEND \"npm run backend\" \"npm run frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
